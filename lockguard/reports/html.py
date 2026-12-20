@@ -32,7 +32,7 @@ h2{font-size:18px;margin:28px 0 8px;padding-bottom:4px;border-bottom:1px solid v
 .muted{color:var(--muted)}.cards{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 16px;min-width:110px}
 .card b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;vertical-align:top;
+table{width:100%;border-collapse:collapse;font-size:14px}.tw{overflow-x:auto}th,td{text-align:left;vertical-align:top;overflow-wrap:anywhere;
 padding:8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}
 code{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
 .sev{font-weight:700;text-transform:uppercase;font-size:12px}
@@ -104,9 +104,9 @@ def render(report: ScanReport) -> str:
         rows = "".join(_row(f) for f in items)
         sections.append(
             f'<h2 class="{sev.label}">{e(sev.name.capitalize())} ({len(items)})</h2>'
-            "<table><thead><tr><th>Severity</th><th>Package</th><th>Problem</th>"
+            "<div class=tw><table><thead><tr><th>Severity</th><th>Package</th><th>Problem</th>"
             "<th>Advisory / rule</th><th>Where</th></tr></thead>"
-            f"<tbody>{rows}</tbody></table>"
+            f"<tbody>{rows}</tbody></table></div>"
         )
     if not sections:
         sections.append("<p>No findings.</p>")
