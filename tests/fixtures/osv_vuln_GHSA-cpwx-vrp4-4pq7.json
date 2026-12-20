@@ -1,0 +1,98 @@
+{
+ "id": "GHSA-cpwx-vrp4-4pq7",
+ "summary": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method",
+ "aliases": [
+  "CVE-2025-27516",
+  "PYSEC-2026-1471"
+ ],
+ "modified": "2026-11-18T00:45:13.756181700Z",
+ "published": "2025-03-05T20:40:14Z",
+ "database_specific": {
+  "nvd_published_at": "2025-03-05T21:15:20Z",
+  "cwe_ids": [
+   "CWE-1336"
+  ],
+  "severity": "MODERATE",
+  "github_reviewed": true,
+  "github_reviewed_at": "2025-03-05T20:40:14Z"
+ },
+ "references": [
+  {
+   "type": "WEB",
+   "url": "https://github.com/pallets/jinja/security/advisories/GHSA-cpwx-vrp4-4pq7"
+  },
+  {
+   "type": "ADVISORY",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27516"
+  },
+  {
+   "type": "WEB",
+   "url": "https://github.com/pallets/jinja/commit/90457bbf33b8662926ae65cdde4c4c32e756e403"
+  },
+  {
+   "type": "PACKAGE",
+   "url": "https://github.com/pallets/jinja"
+  },
+  {
+   "type": "WEB",
+   "url": "https://github.com/pallets/jinja/releases/tag/3.1.6"
+  },
+  {
+   "type": "WEB",
+   "url": "https://github.com/pypa/advisory-database/tree/main/vulns/jinja2/PYSEC-2026-1471.yaml"
+  },
+  {
+   "type": "WEB",
+   "url": "https://lists.debian.org/debian-lts-announce/2025/04/msg00022.html"
+  },
+  {
+   "type": "WEB",
+   "url": "https://lists.debian.org/debian-lts-announce/2025/04/msg00045.html"
+  },
+  {
+   "type": "WEB",
+   "url": "https://pypi.org/project/jinja2"
+  }
+ ],
+ "affected": [
+  {
+   "package": {
+    "name": "jinja2",
+    "ecosystem": "PyPI",
+    "purl": "pkg:pypi/jinja2"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "3.1.6"
+      }
+     ]
+    }
+   ],
+   "versions": [
+    "2.0",
+    "2.0rc1",
+    "2.1",
+    "2.1.1",
+    "2.10",
+    "2.10.1"
+   ],
+   "database_specific": {
+    "last_known_affected_version_range": "<= 3.1.5",
+    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2025/03/GHSA-cpwx-vrp4-4pq7/GHSA-cpwx-vrp4-4pq7.json"
+   }
+  }
+ ],
+ "schema_version": "1.9.2",
+ "severity": [
+  {
+   "type": "CVSS_V4",
+   "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+  }
+ ]
+}
