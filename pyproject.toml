@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lockguard"
+version = "0.1.0"
+description = "Find risky Python dependencies before they reach production: known vulnerabilities, typosquats, yanked and brand-new packages."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Saket Kukatkar" }]
+keywords = ["security", "supply-chain", "dependencies", "osv", "sarif", "typosquatting", "ci"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+lockguard = "lockguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/IamSaketKukatkar/lockguard"
+
+[tool.setuptools]
+packages = ["lockguard", "lockguard.reports"]
+
+[tool.setuptools.package-data]
+lockguard = ["data/*.json"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["examples"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF003"]  # line length is handled by `ruff format`; tests use unicode on purpose
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
