@@ -1,0 +1,4427 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "lockguard",
+          "version": "0.1.0",
+          "semanticVersion": "0.1.0",
+          "informationUri": "https://github.com/IamSaketKukatkar/lockguard",
+          "rules": [
+            {
+              "id": "GHSA-6q48-6c7w-9gw2",
+              "name": "Ghsa6q486c7w9gw2",
+              "shortDescription": {
+                "text": "certifi 2020.12.5: certifi bundles emSign root CAs with compromised intermediate CA keys"
+              },
+              "fullDescription": {
+                "text": "certifi bundles emSign root CAs with compromised intermediate CA keys (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2026.10.18 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "9.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
+            },
+            {
+              "id": "GHSA-rqc4-2hc7-8c8v",
+              "name": "GhsaRqc42hc78c8v",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv allows command injection through activation scripts for a virtual environment"
+              },
+              "fullDescription": {
+                "text": "virtualenv allows command injection through activation scripts for a virtual environment (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 20.26.6 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "9.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-rqc4-2hc7-8c8v"
+            },
+            {
+              "id": "GHSA-xqr8-7jwr-rhp7",
+              "name": "GhsaXqr87jwrRhp7",
+              "shortDescription": {
+                "text": "certifi 2020.12.5: Removal of e-Tugra root certificate"
+              },
+              "fullDescription": {
+                "text": "Removal of e-Tugra root certificate (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2023.7.22 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-xqr8-7jwr-rhp7"
+            },
+            {
+              "id": "PYSEC-2024-230",
+              "name": "Pysec2024230",
+              "shortDescription": {
+                "text": "certifi 2020.12.5: Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. Certifi starting in 2021.05.30 and prior to 2024.07.4 recognized root certificates from `GLOBALTRUST`. Certifi 2024.07.04 removes root certificates f"
+              },
+              "fullDescription": {
+                "text": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. Certifi starting in 2021.05.30 and prior to 2024.07.4 recognized root certificates from `GLOBALTRUST`. Certifi 2024.07.04 removes root certificates f (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2024.7.4 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2024-230"
+            },
+            {
+              "id": "GHSA-jjg7-2v4v-x38h",
+              "name": "GhsaJjg72v4vX38h",
+              "shortDescription": {
+                "text": "idna 2.10: Internationalized Domain Names in Applications (IDNA) vulnerable to denial of service from specially crafted inputs to idna.encode"
+              },
+              "fullDescription": {
+                "text": "Internationalized Domain Names in Applications (IDNA) vulnerable to denial of service from specially crafted inputs to idna.encode (idna 3.15 fixes all 2 advisories found for 2.10.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 3.7 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-jjg7-2v4v-x38h"
+            },
+            {
+              "id": "GHSA-q2x7-8rv6-6q7h",
+              "name": "GhsaQ2x78rv66q7h",
+              "shortDescription": {
+                "text": "jinja2 2.11.3: Jinja has a sandbox breakout through indirect reference to format method"
+              },
+              "fullDescription": {
+                "text": "Jinja has a sandbox breakout through indirect reference to format method (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 3.1.5 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q2x7-8rv6-6q7h"
+            },
+            {
+              "id": "GHSA-2xpw-w6gg-jr37",
+              "name": "Ghsa2xpwW6ggJr37",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3 streaming API improperly handles highly compressed data"
+              },
+              "fullDescription": {
+                "text": "urllib3 streaming API improperly handles highly compressed data (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2.6.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-2xpw-w6gg-jr37"
+            },
+            {
+              "id": "GHSA-38jv-5279-wg99",
+              "name": "Ghsa38jv5279Wg99",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)"
+              },
+              "fullDescription": {
+                "text": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API) (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2.6.3 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-38jv-5279-wg99"
+            },
+            {
+              "id": "GHSA-8988-9cw3-xx77",
+              "name": "Ghsa89889cw3Xx77",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3: HTTPS proxy TLS configuration may be ignored or overridden"
+              },
+              "fullDescription": {
+                "text": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2.8.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77"
+            },
+            {
+              "id": "GHSA-gm62-xv2j-4w53",
+              "name": "GhsaGm62Xv2j4w53",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3 allows an unbounded number of links in the decompression chain"
+              },
+              "fullDescription": {
+                "text": "urllib3 allows an unbounded number of links in the decompression chain (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2.6.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gm62-xv2j-4w53"
+            },
+            {
+              "id": "GHSA-q2q7-5pp4-w6pg",
+              "name": "GhsaQ2q75pp4W6pg",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: Catastrophic backtracking in URL authority parser when passed URL containing many @ characters"
+              },
+              "fullDescription": {
+                "text": "Catastrophic backtracking in URL authority parser when passed URL containing many @ characters (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 1.26.5 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q2q7-5pp4-w6pg"
+            },
+            {
+              "id": "GHSA-v845-jxx5-vc9f",
+              "name": "GhsaV845Jxx5Vc9f",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: `Cookie` HTTP header isn't stripped on cross-origin redirects"
+              },
+              "fullDescription": {
+                "text": "`Cookie` HTTP header isn't stripped on cross-origin redirects (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 1.26.17 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.1"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-v845-jxx5-vc9f"
+            },
+            {
+              "id": "GHSA-vxq7-64xx-v4gw",
+              "name": "GhsaVxq764xxV4gw",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory"
+              },
+              "fullDescription": {
+                "text": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 2.8.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw"
+            },
+            {
+              "id": "GHSA-394h-qwmc-48pf",
+              "name": "Ghsa394hQwmc48pf",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Xonsh activation literals depend on the script decoding codec"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Xonsh activation literals depend on the script decoding codec (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-394h-qwmc-48pf"
+            },
+            {
+              "id": "GHSA-5vjq-rrrf-7h2q",
+              "name": "Ghsa5vjqRrrf7h2q",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv activate runs commands from the environment name in zsh with PROMPT_SUBST"
+              },
+              "fullDescription": {
+                "text": "virtualenv activate runs commands from the environment name in zsh with PROMPT_SUBST (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.4 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5vjq-rrrf-7h2q"
+            },
+            {
+              "id": "GHSA-6w3r-xr62-4xcp",
+              "name": "Ghsa6w3rXr624xcp",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Bash prompt values can change meaning under older compatibility modes"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Bash prompt values can change meaning under older compatibility modes (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6w3r-xr62-4xcp"
+            },
+            {
+              "id": "GHSA-94p9-xgh2-xp45",
+              "name": "Ghsa94p9Xgh2Xp45",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Downloaded seed wheels (pip/setuptools) are not integrity-checked before use"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Downloaded seed wheels (pip/setuptools) are not integrity-checked before use (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.7.12 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-94p9-xgh2-xp45"
+            },
+            {
+              "id": "GHSA-c947-3pg5-gm8q",
+              "name": "GhsaC9473pg5Gm8q",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv activate.fish runs commands from a path or prompt with a backslash before a quote"
+              },
+              "fullDescription": {
+                "text": "virtualenv activate.fish runs commands from a path or prompt with a backslash before a quote (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.2 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-c947-3pg5-gm8q"
+            },
+            {
+              "id": "GHSA-c978-59m8-c77v",
+              "name": "GhsaC97859m8C77v",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Generated POSIX console launchers interpret destination paths as shell syntax"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Generated POSIX console launchers interpret destination paths as shell syntax (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-c978-59m8-c77v"
+            },
+            {
+              "id": "GHSA-fc2g-4w5p-6whm",
+              "name": "GhsaFc2g4w5p6whm",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Seeded files retain permissions from an older cache"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Seeded files retain permissions from an older cache (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-fc2g-4w5p-6whm"
+            },
+            {
+              "id": "GHSA-p58f-9548-mpm2",
+              "name": "GhsaP58f9548Mpm2",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv bash and fish activation scripts execute commands embedded in paths"
+              },
+              "fullDescription": {
+                "text": "virtualenv bash and fish activation scripts execute commands embedded in paths (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.7.13 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-p58f-9548-mpm2"
+            },
+            {
+              "id": "GHSA-qmx5-4p3x-wvqf",
+              "name": "GhsaQmx54p3xWvqf",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Venv configuration readback can reinterpret path boundaries"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Venv configuration readback can reinterpret path boundaries (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.4"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qmx5-4p3x-wvqf"
+            },
+            {
+              "id": "GHSA-vxj4-q4g9-crj7",
+              "name": "GhsaVxj4Q4g9Crj7",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv bash activate runs commands from an environment name with a backslash before $"
+              },
+              "fullDescription": {
+                "text": "virtualenv bash activate runs commands from an environment name with a backslash before $ (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.7 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-vxj4-q4g9-crj7"
+            },
+            {
+              "id": "GHSA-x78j-v8h9-3j2q",
+              "name": "GhsaX78jV8h93j2q",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Command injection via --prompt in activate.bat (batch activator)"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Command injection via --prompt in activate.bat (batch activator) (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.7.12 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-x78j-v8h9-3j2q"
+            },
+            {
+              "id": "GHSA-43fp-rhv2-5gv8",
+              "name": "Ghsa43fpRhv25gv8",
+              "shortDescription": {
+                "text": "certifi 2020.12.5: Certifi removing TrustCor root certificate"
+              },
+              "fullDescription": {
+                "text": "Certifi removing TrustCor root certificate (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2022.12.7 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-43fp-rhv2-5gv8"
+            },
+            {
+              "id": "GHSA-22wc-j8c9-7gxg",
+              "name": "Ghsa22wcJ8c97gxg",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.4"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg"
+            },
+            {
+              "id": "GHSA-69hj-f68j-2879",
+              "name": "Ghsa69hjF68j2879",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path"
+              },
+              "fullDescription": {
+                "text": "filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.2.1 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.1"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-69hj-f68j-2879"
+            },
+            {
+              "id": "GHSA-c7vg-7rqj-fjhq",
+              "name": "GhsaC7vg7rqjFjhq",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Untrusted lock waits can stall release of private async locks"
+              },
+              "fullDescription": {
+                "text": "filelock: Untrusted lock waits can stall release of private async locks (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.7"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq"
+            },
+            {
+              "id": "GHSA-cx2x-xp53-fq3w",
+              "name": "GhsaCx2xXp53Fq3w",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Failed async lock construction disables fork resets for other locks"
+              },
+              "fullDescription": {
+                "text": "filelock: Failed async lock construction disables fork resets for other locks (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.7"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w"
+            },
+            {
+              "id": "GHSA-fmp2-7mgr-gp5h",
+              "name": "GhsaFmp27mgrGp5h",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Planted Windows path prevents private soft-lock recovery"
+              },
+              "fullDescription": {
+                "text": "filelock: Planted Windows path prevents private soft-lock recovery (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.7"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h"
+            },
+            {
+              "id": "GHSA-qmgc-5h2g-mvrw",
+              "name": "GhsaQmgc5h2gMvrw",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock Time-of-Check-Time-of-Use (TOCTOU) Symlink Vulnerability in SoftFileLock"
+              },
+              "fullDescription": {
+                "text": "filelock Time-of-Check-Time-of-Use (TOCTOU) Symlink Vulnerability in SoftFileLock (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 3.20.3 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qmgc-5h2g-mvrw"
+            },
+            {
+              "id": "GHSA-w853-jp5j-5j7f",
+              "name": "GhsaW853Jp5j5j7f",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock has a TOCTOU race condition which allows symlink attacks during lock file creation"
+              },
+              "fullDescription": {
+                "text": "filelock has a TOCTOU race condition which allows symlink attacks during lock file creation (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 3.20.1 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-w853-jp5j-5j7f"
+            },
+            {
+              "id": "GHSA-65pc-fj4g-8rjx",
+              "name": "Ghsa65pcFj4g8rjx",
+              "shortDescription": {
+                "text": "idna 2.10: Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix"
+              },
+              "fullDescription": {
+                "text": "Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix (idna 3.15 fixes all 2 advisories found for 2.10.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 3.15 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-65pc-fj4g-8rjx"
+            },
+            {
+              "id": "GHSA-cpwx-vrp4-4pq7",
+              "name": "GhsaCpwxVrp44pq7",
+              "shortDescription": {
+                "text": "jinja2 2.11.3: Jinja2 vulnerable to sandbox breakout through attr filter selecting format method"
+              },
+              "fullDescription": {
+                "text": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 3.1.6 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cpwx-vrp4-4pq7"
+            },
+            {
+              "id": "GHSA-h5c8-rqwp-cp95",
+              "name": "GhsaH5c8RqwpCp95",
+              "shortDescription": {
+                "text": "jinja2 2.11.3: Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter"
+              },
+              "fullDescription": {
+                "text": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 3.1.3 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.4"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-h5c8-rqwp-cp95"
+            },
+            {
+              "id": "GHSA-h75v-3vvj-5mfj",
+              "name": "GhsaH75v3vvj5mfj",
+              "shortDescription": {
+                "text": "jinja2 2.11.3: Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter"
+              },
+              "fullDescription": {
+                "text": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 3.1.4 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.4"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-h75v-3vvj-5mfj"
+            },
+            {
+              "id": "GHSA-mrwq-x4v8-fh7p",
+              "name": "GhsaMrwqX4v8Fh7p",
+              "shortDescription": {
+                "text": "pygments 2.9.0: Pygments vulnerable to ReDoS"
+              },
+              "fullDescription": {
+                "text": "Pygments vulnerable to ReDoS (pygments 2.20.0 fixes all 2 advisories found for 2.9.0.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.15.1 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-mrwq-x4v8-fh7p"
+            },
+            {
+              "id": "GHSA-6w46-j5rx-g56g",
+              "name": "Ghsa6w46J5rxG56g",
+              "shortDescription": {
+                "text": "pytest 6.2.4: pytest has vulnerable tmpdir handling"
+              },
+              "fullDescription": {
+                "text": "pytest has vulnerable tmpdir handling"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 9.0.3 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g"
+            },
+            {
+              "id": "GHSA-mf9w-mj56-hr94",
+              "name": "GhsaMf9wMj56Hr94",
+              "shortDescription": {
+                "text": "python-dotenv 0.17.1: python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback"
+              },
+              "fullDescription": {
+                "text": "python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 1.2.2 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-mf9w-mj56-hr94"
+            },
+            {
+              "id": "GHSA-9hjg-9r4m-mvj7",
+              "name": "Ghsa9hjg9r4mMvj7",
+              "shortDescription": {
+                "text": "requests 2.25.1: Requests vulnerable to .netrc credentials leak via malicious URLs"
+              },
+              "fullDescription": {
+                "text": "Requests vulnerable to .netrc credentials leak via malicious URLs (requests 2.33.0 fixes all 4 advisories found for 2.25.1.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.32.4 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9hjg-9r4m-mvj7"
+            },
+            {
+              "id": "GHSA-9wx4-h78v-vm56",
+              "name": "Ghsa9wx4H78vVm56",
+              "shortDescription": {
+                "text": "requests 2.25.1: Requests `Session` object does not verify requests after making first request with verify=False"
+              },
+              "fullDescription": {
+                "text": "Requests `Session` object does not verify requests after making first request with verify=False (requests 2.33.0 fixes all 4 advisories found for 2.25.1.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.32.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9wx4-h78v-vm56"
+            },
+            {
+              "id": "GHSA-gc5v-m9x4-r6x2",
+              "name": "GhsaGc5vM9x4R6x2",
+              "shortDescription": {
+                "text": "requests 2.25.1: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function"
+              },
+              "fullDescription": {
+                "text": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function (requests 2.33.0 fixes all 4 advisories found for 2.25.1.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.33.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2"
+            },
+            {
+              "id": "GHSA-j8r2-6x86-q33q",
+              "name": "GhsaJ8r26x86Q33q",
+              "shortDescription": {
+                "text": "requests 2.25.1: Unintended leak of Proxy-Authorization header in requests"
+              },
+              "fullDescription": {
+                "text": "Unintended leak of Proxy-Authorization header in requests (requests 2.33.0 fixes all 4 advisories found for 2.25.1.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.31.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.1"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-j8r2-6x86-q33q"
+            },
+            {
+              "id": "GHSA-34jh-p97f-mpxf",
+              "name": "Ghsa34jhP97fMpxf",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects"
+              },
+              "fullDescription": {
+                "text": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 1.26.19 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.4"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-34jh-p97f-mpxf"
+            },
+            {
+              "id": "GHSA-g4mx-q9vg-27p4",
+              "name": "GhsaG4mxQ9vg27p4",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3's request body not stripped after redirect from 303 status changes request method to GET"
+              },
+              "fullDescription": {
+                "text": "urllib3's request body not stripped after redirect from 303 status changes request method to GET (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 1.26.18 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.2"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-g4mx-q9vg-27p4"
+            },
+            {
+              "id": "GHSA-pq67-6m6q-mj2v",
+              "name": "GhsaPq676m6qMj2v",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation"
+              },
+              "fullDescription": {
+                "text": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.5.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-pq67-6m6q-mj2v"
+            },
+            {
+              "id": "GHSA-qccp-gfcp-xxvc",
+              "name": "GhsaQccpGfcpXxvc",
+              "shortDescription": {
+                "text": "urllib3 1.26.4: urllib3: Sensitive headers forwarded across origins in proxied low-level redirects"
+              },
+              "fullDescription": {
+                "text": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.7.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qccp-gfcp-xxvc"
+            },
+            {
+              "id": "GHSA-43mp-35q3-x3fq",
+              "name": "Ghsa43mp35q3X3fq",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Deletion recovery can change a symlink target's mode"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Deletion recovery can change a symlink target's mode (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-43mp-35q3-x3fq"
+            },
+            {
+              "id": "GHSA-558c-9hv2-4prj",
+              "name": "Ghsa558c9hv24prj",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Generated files can follow existing destination links"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Generated files can follow existing destination links (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-558c-9hv2-4prj"
+            },
+            {
+              "id": "GHSA-597g-3phw-6986",
+              "name": "Ghsa597g3phw6986",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv Has TOCTOU Vulnerabilities in Directory Creation"
+              },
+              "fullDescription": {
+                "text": "virtualenv Has TOCTOU Vulnerabilities in Directory Creation (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 20.36.1 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-597g-3phw-6986"
+            },
+            {
+              "id": "GHSA-9h9j-4vrj-gf7g",
+              "name": "Ghsa9h9j4vrjGf7g",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv writes prompt values into pyvenv.cfg without sanitizing line boundaries, allowing configuration injection"
+              },
+              "fullDescription": {
+                "text": "virtualenv writes prompt values into pyvenv.cfg without sanitizing line boundaries, allowing configuration injection (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 21.7.11 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9h9j-4vrj-gf7g"
+            },
+            {
+              "id": "GHSA-cw65-gx24-rc82",
+              "name": "GhsaCw65Gx24Rc82",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Builtin creation follows linked environment directories"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Builtin creation follows linked environment directories (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cw65-gx24-rc82"
+            },
+            {
+              "id": "GHSA-hhxq-47xx-j5xx",
+              "name": "GhsaHhxq47xxJ5xx",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Seed replacement does not contain metadata deletion paths"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Seed replacement does not contain metadata deletion paths (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-hhxq-47xx-j5xx"
+            },
+            {
+              "id": "PYSEC-2026-4372",
+              "name": "Pysec20264372",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv is a tool for creating isolated virtual python environments. From 21.14.8 until 21.14.10, the app-data seeder can leave an environment linked to temporary package files that virtualenv deletes when creation finishes. The environment-variable and configuration-file forms of symlink_app_dat"
+              },
+              "fullDescription": {
+                "text": "virtualenv is a tool for creating isolated virtual python environments. From 21.14.8 until 21.14.10, the app-data seeder can leave an environment linked to temporary package files that virtualenv deletes when creation finishes. The environment-variable and configuration-file forms of symlink_app_dat (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.10 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/PYSEC-2026-4372"
+            },
+            {
+              "id": "GHSA-57mc-wxv7-332q",
+              "name": "Ghsa57mcWxv7332q",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Read-handle oplock stalls unrelated async tasks on Windows"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-handle oplock stalls unrelated async tasks on Windows (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q"
+            },
+            {
+              "id": "GHSA-5qxg-3g64-7g62",
+              "name": "Ghsa5qxg3g647g62",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Shared-directory entries delay read-write locks beyond timeout"
+              },
+              "fullDescription": {
+                "text": "filelock: Shared-directory entries delay read-write locks beyond timeout (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62"
+            },
+            {
+              "id": "GHSA-6hxh-7x44-pwfg",
+              "name": "Ghsa6hxh7x44Pwfg",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout"
+              },
+              "fullDescription": {
+                "text": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg"
+            },
+            {
+              "id": "GHSA-6w8w-m5rc-xhvp",
+              "name": "Ghsa6w8wM5rcXhvp",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal"
+              },
+              "fullDescription": {
+                "text": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp"
+            },
+            {
+              "id": "GHSA-7mx6-8qvh-pvc4",
+              "name": "Ghsa7mx68qvhPvc4",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Linux overflow UID can admit attacker-owned lock trees"
+              },
+              "fullDescription": {
+                "text": "filelock: Linux overflow UID can admit attacker-owned lock trees (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4"
+            },
+            {
+              "id": "GHSA-8f2v-28m2-26xx",
+              "name": "Ghsa8f2v28m226xx",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Temporary-directory exhaustion can expose files through strict lock publication"
+              },
+              "fullDescription": {
+                "text": "filelock: Temporary-directory exhaustion can expose files through strict lock publication (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx"
+            },
+            {
+              "id": "GHSA-8gxc-gmm5-cjc4",
+              "name": "Ghsa8gxcGmm5Cjc4",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Failed async release can unlock under a later holder"
+              },
+              "fullDescription": {
+                "text": "filelock: Failed async release can unlock under a later holder (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4"
+            },
+            {
+              "id": "GHSA-f37p-fqrx-f498",
+              "name": "GhsaF37pFqrxF498",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Read-only oplock can hold strict lock acquisition past its timeout"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-only oplock can hold strict lock acquisition past its timeout (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498"
+            },
+            {
+              "id": "GHSA-f65c-c2qh-wf3m",
+              "name": "GhsaF65cC2qhWf3m",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Planted claims delay bounded StrictSoftFileLock acquires"
+              },
+              "fullDescription": {
+                "text": "filelock: Planted claims delay bounded StrictSoftFileLock acquires (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m"
+            },
+            {
+              "id": "GHSA-fff3-xpx8-wvvv",
+              "name": "GhsaFff3Xpx8Wvvv",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.2"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv"
+            },
+            {
+              "id": "GHSA-gqj6-5294-r46r",
+              "name": "GhsaGqj65294R46r",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Strict soft lock can chmod unrelated directory"
+              },
+              "fullDescription": {
+                "text": "filelock: Strict soft lock can chmod unrelated directory (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r"
+            },
+            {
+              "id": "GHSA-h4mc-mqxc-5vrm",
+              "name": "GhsaH4mcMqxc5vrm",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Soft locks admit overlapping holders with a foreign procfs mount"
+              },
+              "fullDescription": {
+                "text": "filelock: Soft locks admit overlapping holders with a foreign procfs mount (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm"
+            },
+            {
+              "id": "GHSA-hjx8-83j4-9x3q",
+              "name": "GhsaHjx883j49x3q",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q"
+            },
+            {
+              "id": "GHSA-j77v-qg7h-37qr",
+              "name": "GhsaJ77vQg7h37qr",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: SoftReadWriteLock timeout overrun on growing generation log"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock timeout overrun on growing generation log (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr"
+            },
+            {
+              "id": "GHSA-jcqr-c9r9-vgjh",
+              "name": "GhsaJcqrC9r9Vgjh",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Read-only local account can stall strict lock acquisition on Windows"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-only local account can stall strict lock acquisition on Windows (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh"
+            },
+            {
+              "id": "GHSA-jw9g-h6rh-jp8v",
+              "name": "GhsaJw9gH6rhJp8v",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v"
+            },
+            {
+              "id": "GHSA-q5j8-xrw5-8mhf",
+              "name": "GhsaQ5j8Xrw58mhf",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Writable strict sentinel can admit a soft lock beside its holder"
+              },
+              "fullDescription": {
+                "text": "filelock: Writable strict sentinel can admit a soft lock beside its holder (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf"
+            },
+            {
+              "id": "GHSA-qg3h-xpfc-449f",
+              "name": "GhsaQg3hXpfc449f",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Crafted lock database delays free ReadWriteLock acquisition"
+              },
+              "fullDescription": {
+                "text": "filelock: Crafted lock database delays free ReadWriteLock acquisition (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f"
+            },
+            {
+              "id": "GHSA-qhq2-c99f-cqjv",
+              "name": "GhsaQhq2C99fCqjv",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: Read-only handles can strand strict lock claims on Windows"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-only handles can strand strict lock claims on Windows (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv"
+            },
+            {
+              "id": "GHSA-v72p-9mx4-gh3c",
+              "name": "GhsaV72p9mx4Gh3c",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: ReadWriteLock write holds overlap on read-only SQLite header"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock write holds overlap on read-only SQLite header (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c"
+            },
+            {
+              "id": "GHSA-vggp-mrgc-7g8j",
+              "name": "GhsaVggpMrgc7g8j",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: ReadWriteLock write holds overlap after WAL header race"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock write holds overlap after WAL header race (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j"
+            },
+            {
+              "id": "GHSA-x3f4-g3q6-f985",
+              "name": "GhsaX3f4G3q6F985",
+              "shortDescription": {
+                "text": "filelock 3.0.12: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985"
+            },
+            {
+              "id": "GHSA-5239-wwwm-4pmq",
+              "name": "Ghsa5239Wwwm4pmq",
+              "shortDescription": {
+                "text": "pygments 2.9.0: Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching"
+              },
+              "fullDescription": {
+                "text": "Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching (pygments 2.20.0 fixes all 2 advisories found for 2.9.0.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 2.20.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5239-wwwm-4pmq"
+            },
+            {
+              "id": "GHSA-494p-63j8-28p3",
+              "name": "Ghsa494p63j828p3",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Downloaded wheel selection and caching precede verification"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Downloaded wheel selection and caching precede verification (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-494p-63j8-28p3"
+            },
+            {
+              "id": "GHSA-cx28-75q4-x26q",
+              "name": "GhsaCx2875q4X26q",
+              "shortDescription": {
+                "text": "virtualenv 20.4.6: virtualenv: Pip seeding with download omits wheel digest verification"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Pip seeding with download omits wheel digest verification (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.9 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cx28-75q4-x26q"
+            },
+            {
+              "id": "no-hashes",
+              "name": "NoHashes",
+              "shortDescription": {
+                "text": "No hashes"
+              },
+              "fullDescription": {
+                "text": "Requirements have no --hash values."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "pip-compile --generate-hashes or uv pip compile --generate-hashes adds them."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "hygiene"
+                ],
+                "precision": "medium"
+              }
+            }
+          ]
+        }
+      },
+      "automationDetails": {
+        "id": "lockguard/"
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "toolExecutionNotifications": []
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "GHSA-6q48-6c7w-9gw2",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "certifi 2020.12.5: certifi bundles emSign root CAs with compromised intermediate CA keys certifi bundles emSign root CAs with compromised intermediate CA keys (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.) IDs: GHSA-6q48-6c7w-9gw2, CVE-2026-144304, PYSEC-2026-4320 Fix: Upgrade to 2026.10.18 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "308f5306aa23188f16723a775e9a3a45632605f4b02f2099148126361f230bdd"
+          },
+          "properties": {
+            "severity": "critical",
+            "package": "certifi",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-rqc4-2hc7-8c8v",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv allows command injection through activation scripts for a virtual environment virtualenv allows command injection through activation scripts for a virtual environment (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-rqc4-2hc7-8c8v, CVE-2024-53899, BIT-virtualenv-2024-53899, PYSEC-2024-187 Fix: Upgrade to 20.26.6 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "5981798d8e115ed84cc041deff48e974264c4912fc8fd5ecec9509953c38f712"
+          },
+          "properties": {
+            "severity": "critical",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-xqr8-7jwr-rhp7",
+          "ruleIndex": 2,
+          "level": "error",
+          "message": {
+            "text": "certifi 2020.12.5: Removal of e-Tugra root certificate Removal of e-Tugra root certificate (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.) IDs: GHSA-xqr8-7jwr-rhp7, CVE-2023-37920, PYSEC-2023-135 Fix: Upgrade to 2023.7.22 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "ef99353adb82668d7160a717933eba8e05d139b2c1403389be2b58796d567f6a"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "certifi",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "PYSEC-2024-230",
+          "ruleIndex": 3,
+          "level": "error",
+          "message": {
+            "text": "certifi 2020.12.5: Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. Certifi starting in 2021.05.30 and prior to 2024.07.4 recognized root certificates from `GLOBALTRUST`. Certifi 2024.07.04 removes root certificates f Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. Certifi starting in 2021.05.30 and prior to 2024.07.4 recognized root certificates from `GLOBALTRUST`. Certifi 2024.07.04 removes root certificates f (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.) IDs: PYSEC-2024-230, CVE-2024-39689, GHSA-248v-346w-9cwc Fix: Upgrade to 2024.7.4 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "dd4f461f57bb0f95cf3a0147a7ad3c2206eb60f7376b85e62f9c32da0375c715"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "certifi",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-jjg7-2v4v-x38h",
+          "ruleIndex": 4,
+          "level": "error",
+          "message": {
+            "text": "idna 2.10: Internationalized Domain Names in Applications (IDNA) vulnerable to denial of service from specially crafted inputs to idna.encode Internationalized Domain Names in Applications (IDNA) vulnerable to denial of service from specially crafted inputs to idna.encode (idna 3.15 fixes all 2 advisories found for 2.10.) IDs: GHSA-jjg7-2v4v-x38h, CVE-2024-3651, PYSEC-2024-60 Fix: Upgrade to 3.7 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "e439bd76826fcb4e15f4e014688232edba543e478f7a06c504c211f168461e91"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "idna",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-q2x7-8rv6-6q7h",
+          "ruleIndex": 5,
+          "level": "error",
+          "message": {
+            "text": "jinja2 2.11.3: Jinja has a sandbox breakout through indirect reference to format method Jinja has a sandbox breakout through indirect reference to format method (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.) IDs: GHSA-q2x7-8rv6-6q7h, CVE-2024-56326, PYSEC-2026-1475 Fix: Upgrade to 3.1.5 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "257ca41bb3c9d2d9165de5fd70d74146560e933264d09aaaf20610a71d8050ee"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "jinja2",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-2xpw-w6gg-jr37",
+          "ruleIndex": 6,
+          "level": "error",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3 streaming API improperly handles highly compressed data urllib3 streaming API improperly handles highly compressed data (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-2xpw-w6gg-jr37, CVE-2025-66471, PYSEC-2026-1994 Fix: Upgrade to 2.6.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "da3f7a400f9395ca4a11c5124fe4945ac0cbddc4c3e69241f3e291ff75bdf362"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-38jv-5279-wg99",
+          "ruleIndex": 7,
+          "level": "error",
+          "message": {
+            "text": "urllib3 1.26.4: Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API) Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API) (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-38jv-5279-wg99, CVE-2026-21441, PYSEC-2026-1996 Fix: Upgrade to 2.6.3 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "99b20bb53c3b8e2728339ede8948ea2257c69c4aac417cf20bed8629541b7f5d"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-8988-9cw3-xx77",
+          "ruleIndex": 8,
+          "level": "error",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3: HTTPS proxy TLS configuration may be ignored or overridden urllib3: HTTPS proxy TLS configuration may be ignored or overridden (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-8988-9cw3-xx77, CVE-2026-97687, PYSEC-2026-4175 Fix: Upgrade to 2.8.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "bc61fc6901f2911b96b419cb2bbb5f990864846c1ac379f233f8da309f8d79e8"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-gm62-xv2j-4w53",
+          "ruleIndex": 9,
+          "level": "error",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3 allows an unbounded number of links in the decompression chain urllib3 allows an unbounded number of links in the decompression chain (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-gm62-xv2j-4w53, CVE-2025-66418, PYSEC-2026-1998 Fix: Upgrade to 2.6.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "51a401fed5b8f587d6e9539818d1a54001b7cbd1f940748445454ddb8d2d452b"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-q2q7-5pp4-w6pg",
+          "ruleIndex": 10,
+          "level": "error",
+          "message": {
+            "text": "urllib3 1.26.4: Catastrophic backtracking in URL authority parser when passed URL containing many @ characters Catastrophic backtracking in URL authority parser when passed URL containing many @ characters (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-q2q7-5pp4-w6pg, CVE-2021-33503, PYSEC-2021-108 Fix: Upgrade to 1.26.5 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c73c4e734969d71e9ee9472146cf559077da50e2d8c18b86e79326e813128c78"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-v845-jxx5-vc9f",
+          "ruleIndex": 11,
+          "level": "error",
+          "message": {
+            "text": "urllib3 1.26.4: `Cookie` HTTP header isn't stripped on cross-origin redirects `Cookie` HTTP header isn't stripped on cross-origin redirects (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-v845-jxx5-vc9f, CVE-2023-43804, PYSEC-2023-192 Fix: Upgrade to 1.26.17 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "976dac9a00e11da2577846737e048d7079f82e9d84fa3e4be18ac72005082d2d"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-vxq7-64xx-v4gw",
+          "ruleIndex": 12,
+          "level": "error",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-vxq7-64xx-v4gw, CVE-2026-97689, PYSEC-2026-4177 Fix: Upgrade to 2.8.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "b8a2efda73fd5078cd12c6bdd836f91e2e75f47b02f3ecb23e4d45cc7c4925e9"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-394h-qwmc-48pf",
+          "ruleIndex": 13,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Xonsh activation literals depend on the script decoding codec virtualenv: Xonsh activation literals depend on the script decoding codec (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-394h-qwmc-48pf, CVE-2026-113718, BIT-virtualenv-2026-113718, PYSEC-2026-4377 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "4550deb9931f331f134321954be5e0227182b5d37ab900554e2e20df246a88cc"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-5vjq-rrrf-7h2q",
+          "ruleIndex": 14,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv activate runs commands from the environment name in zsh with PROMPT_SUBST virtualenv activate runs commands from the environment name in zsh with PROMPT_SUBST (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-5vjq-rrrf-7h2q, CVE-2026-113726, BIT-virtualenv-2026-113726, PYSEC-2026-4385 Fix: Upgrade to 21.14.4 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "85467b93e201fcaf7e84b9c5eec766a25075192989cf3f31419a52d13eaa3480"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-6w3r-xr62-4xcp",
+          "ruleIndex": 15,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Bash prompt values can change meaning under older compatibility modes virtualenv: Bash prompt values can change meaning under older compatibility modes (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-6w3r-xr62-4xcp, CVE-2026-113723, BIT-virtualenv-2026-113723, PYSEC-2026-4382 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "0c2b8571accf34a16d9b7b298f5c35531044ae14e83d28cb28ebf1033f47ee55"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-94p9-xgh2-xp45",
+          "ruleIndex": 16,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Downloaded seed wheels (pip/setuptools) are not integrity-checked before use virtualenv: Downloaded seed wheels (pip/setuptools) are not integrity-checked before use (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-94p9-xgh2-xp45, CVE-2026-102930, BIT-virtualenv-2026-102930, PYSEC-2026-4011 Fix: Upgrade to 21.7.12 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "4a382b15dd7b5994a2cbf4127afcc77e0e271771d0b78a28911e980885f39755"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-c947-3pg5-gm8q",
+          "ruleIndex": 17,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv activate.fish runs commands from a path or prompt with a backslash before a quote virtualenv activate.fish runs commands from a path or prompt with a backslash before a quote (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-c947-3pg5-gm8q, CVE-2026-113732, BIT-virtualenv-2026-113732, PYSEC-2026-4386 Fix: Upgrade to 21.14.2 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "92fca088ac24ce9d49b50e4ad040ac1b7c59dcc4455773d0e25523213ea9b33d"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-c978-59m8-c77v",
+          "ruleIndex": 18,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Generated POSIX console launchers interpret destination paths as shell syntax virtualenv: Generated POSIX console launchers interpret destination paths as shell syntax (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-c978-59m8-c77v, CVE-2026-113722, BIT-virtualenv-2026-113722, PYSEC-2026-4381 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "92c7741599a7d2a8d7d291d02cf439abd910bb8e8c617a5c6c63caaafb560cd1"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-fc2g-4w5p-6whm",
+          "ruleIndex": 19,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Seeded files retain permissions from an older cache virtualenv: Seeded files retain permissions from an older cache (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-fc2g-4w5p-6whm, CVE-2026-113720, BIT-virtualenv-2026-113720, PYSEC-2026-4379 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "ca85f3f2a3c861ceace7f7be0679a692eef5940ccbb418c1f4c59486b040a2ad"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-p58f-9548-mpm2",
+          "ruleIndex": 20,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv bash and fish activation scripts execute commands embedded in paths virtualenv bash and fish activation scripts execute commands embedded in paths (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-p58f-9548-mpm2, CVE-2026-102925, BIT-virtualenv-2026-102925, PYSEC-2026-4013 Fix: Upgrade to 21.7.13 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "3255c1f6b2cd18accedd716664242308ce47db9d879036ac709bcf52e7aed5a6"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-qmx5-4p3x-wvqf",
+          "ruleIndex": 21,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Venv configuration readback can reinterpret path boundaries virtualenv: Venv configuration readback can reinterpret path boundaries (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-qmx5-4p3x-wvqf, CVE-2026-113715, BIT-virtualenv-2026-113715, PYSEC-2026-4374 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "620ebba9da9b7645853bc35ec883e85de78f9cbf65277d5cf1f3fb544cef9205"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-vxj4-q4g9-crj7",
+          "ruleIndex": 22,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv bash activate runs commands from an environment name with a backslash before $ virtualenv bash activate runs commands from an environment name with a backslash before $ (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-vxj4-q4g9-crj7, CVE-2026-113725, BIT-virtualenv-2026-113725, PYSEC-2026-4384 Fix: Upgrade to 21.14.7 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "4d4a9aba8e7d1ae05fbc3ceb599e64ccb36071eda7fa6e3c903fc599f29742b0"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-x78j-v8h9-3j2q",
+          "ruleIndex": 23,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Command injection via --prompt in activate.bat (batch activator) virtualenv: Command injection via --prompt in activate.bat (batch activator) (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-x78j-v8h9-3j2q, CVE-2026-102937, BIT-virtualenv-2026-102937, PYSEC-2026-4014 Fix: Upgrade to 21.7.12 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "bb2efe125566fa17434c0d7e9f22811b1d3d9758e9faefd32475793706944ba5"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-43fp-rhv2-5gv8",
+          "ruleIndex": 24,
+          "level": "warning",
+          "message": {
+            "text": "certifi 2020.12.5: Certifi removing TrustCor root certificate Certifi removing TrustCor root certificate (certifi 2026.10.18 fixes all 4 advisories found for 2020.12.5.) IDs: GHSA-43fp-rhv2-5gv8, CVE-2022-23491, PYSEC-2022-42986 Fix: Upgrade to 2022.12.7 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c26648bde66fe541247206449f7c375945feeb288811f1e278b3debbf819b595"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "certifi",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-22wc-j8c9-7gxg",
+          "ruleIndex": 25,
+          "level": "warning",
+          "message": {
+            "text": "filelock 3.0.12: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-22wc-j8c9-7gxg, CVE-2026-144395 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "73cbb4d14591584fe489478733e751d9b501f309d8460b64b8af5e1920e4faa9"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-69hj-f68j-2879",
+          "ruleIndex": 26,
+          "level": "warning",
+          "message": {
+            "text": "filelock 3.0.12: filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-69hj-f68j-2879, CVE-2026-112909 Fix: Upgrade to 4.2.1 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "10ab4f5112f360ac386518f7ada28c79c03efaf76d60b2a8733e7d96a0282586"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-c7vg-7rqj-fjhq",
+          "ruleIndex": 27,
+          "level": "warning",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Untrusted lock waits can stall release of private async locks filelock: Untrusted lock waits can stall release of private async locks (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-c7vg-7rqj-fjhq, CVE-2026-144340 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "8dc761f1ee12e2d97a9b0d842541d417de133b4cf3e05abfa2d3c0bee495dfb1"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-cx2x-xp53-fq3w",
+          "ruleIndex": 28,
+          "level": "warning",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Failed async lock construction disables fork resets for other locks filelock: Failed async lock construction disables fork resets for other locks (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-cx2x-xp53-fq3w, CVE-2026-144335 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "72c2309d14e71010c2754fa462e845bf2c84a58bbad0814911c8fc332eeb1959"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-fmp2-7mgr-gp5h",
+          "ruleIndex": 29,
+          "level": "warning",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Planted Windows path prevents private soft-lock recovery filelock: Planted Windows path prevents private soft-lock recovery (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-fmp2-7mgr-gp5h, CVE-2026-144334 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "21577234724a45da3ff469a6861c78057da0b243fb818e60374533ac858369ad"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-qmgc-5h2g-mvrw",
+          "ruleIndex": 30,
+          "level": "warning",
+          "message": {
+            "text": "filelock 3.0.12: filelock Time-of-Check-Time-of-Use (TOCTOU) Symlink Vulnerability in SoftFileLock filelock Time-of-Check-Time-of-Use (TOCTOU) Symlink Vulnerability in SoftFileLock (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-qmgc-5h2g-mvrw, CVE-2026-22701, PYSEC-2026-1374 Fix: Upgrade to 3.20.3 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "0c21d88bf86dfc4af63eb7d0d53224ffdc9d87617c26cc9d053cb3d3ae27076e"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-w853-jp5j-5j7f",
+          "ruleIndex": 31,
+          "level": "warning",
+          "message": {
+            "text": "filelock 3.0.12: filelock has a TOCTOU race condition which allows symlink attacks during lock file creation filelock has a TOCTOU race condition which allows symlink attacks during lock file creation (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-w853-jp5j-5j7f, CVE-2025-68146, PYSEC-2026-1375 Fix: Upgrade to 3.20.1 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "03b74fd35b639df450c22203518edf2d9b8573014e12d2f35d52bf089d73e947"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-65pc-fj4g-8rjx",
+          "ruleIndex": 32,
+          "level": "warning",
+          "message": {
+            "text": "idna 2.10: Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass CVE-2024-3651 fix (idna 3.15 fixes all 2 advisories found for 2.10.) IDs: GHSA-65pc-fj4g-8rjx, CVE-2026-45409, PYSEC-2026-215 Fix: Upgrade to 3.15 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c9b864b6385409c8fb7446f1bfe506a7b43a11a3e7d97f45e37e968bff7eb340"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "idna",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-cpwx-vrp4-4pq7",
+          "ruleIndex": 33,
+          "level": "warning",
+          "message": {
+            "text": "jinja2 2.11.3: Jinja2 vulnerable to sandbox breakout through attr filter selecting format method Jinja2 vulnerable to sandbox breakout through attr filter selecting format method (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.) IDs: GHSA-cpwx-vrp4-4pq7, CVE-2025-27516, PYSEC-2026-1471 Fix: Upgrade to 3.1.6 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "3f9b51916d2a50b8f56a30509285337f983942023ac33c53a18d7b702bcb3727"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "jinja2",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-h5c8-rqwp-cp95",
+          "ruleIndex": 34,
+          "level": "warning",
+          "message": {
+            "text": "jinja2 2.11.3: Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.) IDs: GHSA-h5c8-rqwp-cp95, CVE-2024-22195, PYSEC-2026-1473 Fix: Upgrade to 3.1.3 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "25c53af3a5e5b126e76287f867dc419440ffbc9f5ebb8f91b109545071cdcc3f"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "jinja2",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-h75v-3vvj-5mfj",
+          "ruleIndex": 35,
+          "level": "warning",
+          "message": {
+            "text": "jinja2 2.11.3: Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter (jinja2 3.1.6 fixes all 4 advisories found for 2.11.3.) IDs: GHSA-h75v-3vvj-5mfj, CVE-2024-34064, PYSEC-2026-1474 Fix: Upgrade to 3.1.4 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 47
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "fe5a97575a934d76875f337bccd5cbb8f59e77bda3eb93fbeda4d738075300b9"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "jinja2",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-mrwq-x4v8-fh7p",
+          "ruleIndex": 36,
+          "level": "warning",
+          "message": {
+            "text": "pygments 2.9.0: Pygments vulnerable to ReDoS Pygments vulnerable to ReDoS (pygments 2.20.0 fixes all 2 advisories found for 2.9.0.) IDs: GHSA-mrwq-x4v8-fh7p, CVE-2022-40896, PYSEC-2023-117 Fix: Upgrade to 2.15.1 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 81
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "48448436a4827ece70e1886967c4e50e9b994b7ffe56b66e44bd2751f44b239a"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "pygments",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-6w46-j5rx-g56g",
+          "ruleIndex": 37,
+          "level": "warning",
+          "message": {
+            "text": "pytest 6.2.4: pytest has vulnerable tmpdir handling pytest has vulnerable tmpdir handling IDs: GHSA-6w46-j5rx-g56g, CVE-2025-71176, PYSEC-2026-1845 Fix: Upgrade to 9.0.3 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 87
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "8cd6396d881dca570283a031e0c99eb4e283b2d1bcab55fe87652cde12cdd4c6"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "pytest",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-mf9w-mj56-hr94",
+          "ruleIndex": 38,
+          "level": "warning",
+          "message": {
+            "text": "python-dotenv 0.17.1: python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback IDs: GHSA-mf9w-mj56-hr94, CVE-2026-28684, PYSEC-2026-2270 Fix: Upgrade to 1.2.2 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 89
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "dcbce2dc658e9713554abd42f4c76a558a352020bc4db9eae3fa15e267e63693"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "python-dotenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-9hjg-9r4m-mvj7",
+          "ruleIndex": 39,
+          "level": "warning",
+          "message": {
+            "text": "requests 2.25.1: Requests vulnerable to .netrc credentials leak via malicious URLs Requests vulnerable to .netrc credentials leak via malicious URLs (requests 2.33.0 fixes all 4 advisories found for 2.25.1.) IDs: GHSA-9hjg-9r4m-mvj7, CVE-2024-47081, PYSEC-2026-1872 Fix: Upgrade to 2.32.4 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 95
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "aef4cfb246323ca27cbfde84badb161efe315481e9883e96ea09af12af185a29"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "requests",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-9wx4-h78v-vm56",
+          "ruleIndex": 40,
+          "level": "warning",
+          "message": {
+            "text": "requests 2.25.1: Requests `Session` object does not verify requests after making first request with verify=False Requests `Session` object does not verify requests after making first request with verify=False (requests 2.33.0 fixes all 4 advisories found for 2.25.1.) IDs: GHSA-9wx4-h78v-vm56, CVE-2024-35195, PYSEC-2026-1873 Fix: Upgrade to 2.32.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 95
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c3b2a85f020bc5c20f3386072c853cef1902a30cb7ca880d16ad7d832e7aff6c"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "requests",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-gc5v-m9x4-r6x2",
+          "ruleIndex": 41,
+          "level": "warning",
+          "message": {
+            "text": "requests 2.25.1: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function (requests 2.33.0 fixes all 4 advisories found for 2.25.1.) IDs: GHSA-gc5v-m9x4-r6x2, CVE-2026-25645, PYSEC-2026-2275 Fix: Upgrade to 2.33.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 95
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "520717dcd6736b8a92ed5143c4f97f11a3f9be389521e01e800b1c3b751c11fd"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "requests",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-j8r2-6x86-q33q",
+          "ruleIndex": 42,
+          "level": "warning",
+          "message": {
+            "text": "requests 2.25.1: Unintended leak of Proxy-Authorization header in requests Unintended leak of Proxy-Authorization header in requests (requests 2.33.0 fixes all 4 advisories found for 2.25.1.) IDs: GHSA-j8r2-6x86-q33q, CVE-2023-32681, PYSEC-2023-74 Fix: Upgrade to 2.31.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 95
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "606769ddb102f5d74eae467c87925c8f470a1b24cecb58b3dfea72509c428b25"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "requests",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-34jh-p97f-mpxf",
+          "ruleIndex": 43,
+          "level": "warning",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-34jh-p97f-mpxf, CVE-2024-37891, PYSEC-2026-1995 Fix: Upgrade to 1.26.19 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "6321f49039dcfafe8a0fa785826fd985e5141d32795d21ad9f38d1f174fdb127"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-g4mx-q9vg-27p4",
+          "ruleIndex": 44,
+          "level": "warning",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3's request body not stripped after redirect from 303 status changes request method to GET urllib3's request body not stripped after redirect from 303 status changes request method to GET (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-g4mx-q9vg-27p4, CVE-2023-45803, PYSEC-2023-212 Fix: Upgrade to 1.26.18 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "9106532dcb963b23c28fc24395a2f27ad9ed2ba954bed3ddd348b1f554411076"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-pq67-6m6q-mj2v",
+          "ruleIndex": 45,
+          "level": "warning",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-pq67-6m6q-mj2v, CVE-2025-50181, PYSEC-2026-1999 Fix: Upgrade to 2.5.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "e4369248758a4a76ace3b9ae0bdb9cdd5f0cf9176bccf5d970d188fa7019bb01"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-qccp-gfcp-xxvc",
+          "ruleIndex": 46,
+          "level": "warning",
+          "message": {
+            "text": "urllib3 1.26.4: urllib3: Sensitive headers forwarded across origins in proxied low-level redirects urllib3: Sensitive headers forwarded across origins in proxied low-level redirects (urllib3 2.8.0 fixes all 11 advisories found for 1.26.4.) IDs: GHSA-qccp-gfcp-xxvc, CVE-2026-44431, PYSEC-2026-141 Fix: Upgrade to 2.7.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 140
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "93bec4646704d882630b3c46770e3de89bb519a78e264d911ca2b5e442d78647"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "urllib3",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-43mp-35q3-x3fq",
+          "ruleIndex": 47,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Deletion recovery can change a symlink target's mode virtualenv: Deletion recovery can change a symlink target's mode (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-43mp-35q3-x3fq, CVE-2026-113724, BIT-virtualenv-2026-113724, PYSEC-2026-4383 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "992cb3868010a9172df4f84c7110cb84e025ed1cf927208c942612491a663228"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-558c-9hv2-4prj",
+          "ruleIndex": 48,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Generated files can follow existing destination links virtualenv: Generated files can follow existing destination links (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-558c-9hv2-4prj, CVE-2026-113721, BIT-virtualenv-2026-113721, PYSEC-2026-4380 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "93bc5f5876b9e7c7eb3738a30207624e1bcc255bbba399c1ff6406bcfe8c9d9d"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-597g-3phw-6986",
+          "ruleIndex": 49,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv Has TOCTOU Vulnerabilities in Directory Creation virtualenv Has TOCTOU Vulnerabilities in Directory Creation (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-597g-3phw-6986, CVE-2026-22702, BIT-virtualenv-2026-22702, PYSEC-2026-2009 Fix: Upgrade to 20.36.1 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7851c5c54149e5cad81d44074e49e8c25298accae974c149b2a319b249004ea9"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-9h9j-4vrj-gf7g",
+          "ruleIndex": 50,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv writes prompt values into pyvenv.cfg without sanitizing line boundaries, allowing configuration injection virtualenv writes prompt values into pyvenv.cfg without sanitizing line boundaries, allowing configuration injection (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-9h9j-4vrj-gf7g, CVE-2026-102938, BIT-virtualenv-2026-102938, PYSEC-2026-4012 Fix: Upgrade to 21.7.11 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "8c70f260ae2d01f91f790312dccbbe13c351191230de7a1de2afe38b9f9b0d46"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-cw65-gx24-rc82",
+          "ruleIndex": 51,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Builtin creation follows linked environment directories virtualenv: Builtin creation follows linked environment directories (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-cw65-gx24-rc82, CVE-2026-113716, BIT-virtualenv-2026-113716, PYSEC-2026-4375 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "d3dd71b720d0eb3665a2c1f54784686fa43910ba9086c64c0d7a7985ea9bf551"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-hhxq-47xx-j5xx",
+          "ruleIndex": 52,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Seed replacement does not contain metadata deletion paths virtualenv: Seed replacement does not contain metadata deletion paths (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-hhxq-47xx-j5xx, CVE-2026-113719, BIT-virtualenv-2026-113719, PYSEC-2026-4378 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "30f911bd757a70ed51be0f67e2e70544eab6f014805a91eef1c5b7d69c4e8873"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "PYSEC-2026-4372",
+          "ruleIndex": 53,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv is a tool for creating isolated virtual python environments. From 21.14.8 until 21.14.10, the app-data seeder can leave an environment linked to temporary package files that virtualenv deletes when creation finishes. The environment-variable and configuration-file forms of symlink_app_dat virtualenv is a tool for creating isolated virtual python environments. From 21.14.8 until 21.14.10, the app-data seeder can leave an environment linked to temporary package files that virtualenv deletes when creation finishes. The environment-variable and configuration-file forms of symlink_app_dat (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: PYSEC-2026-4372, CVE-2026-113713, BIT-virtualenv-2026-113713, GHSA-4f8h-vr72-p32c Fix: Upgrade to 21.14.10 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "f641b2f459207e2558a9cec3e99f924d8d67687880bedd46d5f36379ebc58668"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-57mc-wxv7-332q",
+          "ruleIndex": 54,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Read-handle oplock stalls unrelated async tasks on Windows filelock: Read-handle oplock stalls unrelated async tasks on Windows (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-57mc-wxv7-332q, CVE-2026-144339 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "814ac1ba6ba8ab7ddb3332f45a97de5eed2e44ef1bc693785259895ea5103c97"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-5qxg-3g64-7g62",
+          "ruleIndex": 55,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Shared-directory entries delay read-write locks beyond timeout filelock: Shared-directory entries delay read-write locks beyond timeout (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-5qxg-3g64-7g62, CVE-2026-144338 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "6010d4b307547d031fdd469a5fe52d30c65e0975e37ee7719d69769e437be242"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-6hxh-7x44-pwfg",
+          "ruleIndex": 56,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-6hxh-7x44-pwfg, CVE-2026-144389 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c9ea16ceee3b552831542b48a268c12a378fa0fa82edfe10dbdfbce842c6ce38"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-6w8w-m5rc-xhvp",
+          "ruleIndex": 57,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-6w8w-m5rc-xhvp, CVE-2026-144403 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "2aae66d144eb33e8b388051e54da9894f92ffa5d6cfc4bb67587142c58757a1e"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-7mx6-8qvh-pvc4",
+          "ruleIndex": 58,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Linux overflow UID can admit attacker-owned lock trees filelock: Linux overflow UID can admit attacker-owned lock trees (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-7mx6-8qvh-pvc4, CVE-2026-144382 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "3b42e792c9d94820988de7d34e1b8e56e1f8a25f48ff533f56a65a3a1ce866af"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-8f2v-28m2-26xx",
+          "ruleIndex": 59,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Temporary-directory exhaustion can expose files through strict lock publication filelock: Temporary-directory exhaustion can expose files through strict lock publication (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-8f2v-28m2-26xx, CVE-2026-144388 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "46b68f878f0255fe481e3bc12dc08a20051e9ce080fa398a57e3a4e17b15c062"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-8gxc-gmm5-cjc4",
+          "ruleIndex": 60,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Failed async release can unlock under a later holder filelock: Failed async release can unlock under a later holder (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-8gxc-gmm5-cjc4, CVE-2026-144383 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "bfb1352eec4a3e660248fa7c1597a089d98bcd10550201575b1efd3d04151deb"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-f37p-fqrx-f498",
+          "ruleIndex": 61,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Read-only oplock can hold strict lock acquisition past its timeout filelock: Read-only oplock can hold strict lock acquisition past its timeout (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-f37p-fqrx-f498, CVE-2026-144392 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7ef7fceacac25b939ec0c5627d24493c60df199ad885b559dd26c1a253b218d8"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-f65c-c2qh-wf3m",
+          "ruleIndex": 62,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Planted claims delay bounded StrictSoftFileLock acquires filelock: Planted claims delay bounded StrictSoftFileLock acquires (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-f65c-c2qh-wf3m, CVE-2026-144333 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "b86f3fc30cded98744c496642f04ce8e3de937a770d7ac0cc6f2e712c0c17785"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-fff3-xpx8-wvvv",
+          "ruleIndex": 63,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-fff3-xpx8-wvvv, CVE-2026-144394 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "2ce8229ad07c237026c5e71052e5e6a47e1c1ce45c408940c7f5c4e8c7abe302"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-gqj6-5294-r46r",
+          "ruleIndex": 64,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Strict soft lock can chmod unrelated directory filelock: Strict soft lock can chmod unrelated directory (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-gqj6-5294-r46r, CVE-2026-144381 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c40dbcf6567a9cbca75a3f1e7b498711f9291012631a873a4779e7ae74570c50"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-h4mc-mqxc-5vrm",
+          "ruleIndex": 65,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Soft locks admit overlapping holders with a foreign procfs mount filelock: Soft locks admit overlapping holders with a foreign procfs mount (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-h4mc-mqxc-5vrm, CVE-2026-144384 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "b846dcc04813007482b2a01152bf613b23381553b41150e9551ea97d117ae1e5"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-hjx8-83j4-9x3q",
+          "ruleIndex": 66,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-hjx8-83j4-9x3q, CVE-2026-144353 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "6e34e09dccb2fcc0a9c43bb4c8a4b4c7a5a7a7a58192a60c1267bf42d2901544"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-j77v-qg7h-37qr",
+          "ruleIndex": 67,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: SoftReadWriteLock timeout overrun on growing generation log filelock: SoftReadWriteLock timeout overrun on growing generation log (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-j77v-qg7h-37qr, CVE-2026-144387 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "1c9958ea41f5547383106beb9fa9c56e04141820c4195aa282ea3cb7f45644f1"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-jcqr-c9r9-vgjh",
+          "ruleIndex": 68,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Read-only local account can stall strict lock acquisition on Windows filelock: Read-only local account can stall strict lock acquisition on Windows (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-jcqr-c9r9-vgjh, CVE-2026-144342 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "1fc217d08d8ae3856b465daec9b1b52f4351118fe76fbe822870970409b93cf8"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-jw9g-h6rh-jp8v",
+          "ruleIndex": 69,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-jw9g-h6rh-jp8v, CVE-2026-144393 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c4e8cd1a57272f045be0475e12a2b8402a62b63775f7f59a3cd968ce348bd076"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-q5j8-xrw5-8mhf",
+          "ruleIndex": 70,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Writable strict sentinel can admit a soft lock beside its holder filelock: Writable strict sentinel can admit a soft lock beside its holder (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-q5j8-xrw5-8mhf, CVE-2026-144391 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c76b22c191dc28bd8985bf1bf91c711c525f63b1749a09eab1dfbba3022a23e4"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-qg3h-xpfc-449f",
+          "ruleIndex": 71,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Crafted lock database delays free ReadWriteLock acquisition filelock: Crafted lock database delays free ReadWriteLock acquisition (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-qg3h-xpfc-449f, CVE-2026-144336 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "486f1aed8875803ab3c04362e45defae4d3ed2db5eee876736a20bb6bb0afc6d"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-qhq2-c99f-cqjv",
+          "ruleIndex": 72,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: Read-only handles can strand strict lock claims on Windows filelock: Read-only handles can strand strict lock claims on Windows (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-qhq2-c99f-cqjv, CVE-2026-144404 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "d4f8e5043855dcba6d031f1bed655737ba53e4a0e9342b42998efe1327a1ddd1"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-v72p-9mx4-gh3c",
+          "ruleIndex": 73,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: ReadWriteLock write holds overlap on read-only SQLite header filelock: ReadWriteLock write holds overlap on read-only SQLite header (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-v72p-9mx4-gh3c, CVE-2026-144352 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "95c88f9b717f58a22f549d8758f85573e1140de7f5ebb338e728d06dfb289c8d"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-vggp-mrgc-7g8j",
+          "ruleIndex": 74,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: ReadWriteLock write holds overlap after WAL header race filelock: ReadWriteLock write holds overlap after WAL header race (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-vggp-mrgc-7g8j, CVE-2026-144385 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "a0430b4ba9ce4098902fc48354982dffffc4c85b4e657170516f30f52dadf745"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-x3f4-g3q6-f985",
+          "ruleIndex": 75,
+          "level": "note",
+          "message": {
+            "text": "filelock 3.0.12: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse (filelock 4.3.0 fixes all 29 advisories found for 3.0.12.) IDs: GHSA-x3f4-g3q6-f985, CVE-2026-144386 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 33
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "465f48eab9e89087c22ab2c0ad33017b7685370cea8415a920414e0c9e95f404"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-5239-wwwm-4pmq",
+          "ruleIndex": 76,
+          "level": "note",
+          "message": {
+            "text": "pygments 2.9.0: Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching (pygments 2.20.0 fixes all 2 advisories found for 2.9.0.) IDs: GHSA-5239-wwwm-4pmq, CVE-2026-4539, PYSEC-2026-2987 Fix: Upgrade to 2.20.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 81
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "b1f22444bcca2abc9d7c8f89bb82a90bbe127f87592d9a32ba7448add0a78b03"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "pygments",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-494p-63j8-28p3",
+          "ruleIndex": 77,
+          "level": "note",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Downloaded wheel selection and caching precede verification virtualenv: Downloaded wheel selection and caching precede verification (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-494p-63j8-28p3, CVE-2026-113714, BIT-virtualenv-2026-113714, PYSEC-2026-4373 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "281dc356d3071d95b0538031cd56265a98890ccb123026a718574f7c0378171e"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-cx28-75q4-x26q",
+          "ruleIndex": 78,
+          "level": "note",
+          "message": {
+            "text": "virtualenv 20.4.6: virtualenv: Pip seeding with download omits wheel digest verification virtualenv: Pip seeding with download omits wheel digest verification (virtualenv 21.14.10 fixes all 21 advisories found for 20.4.6.) IDs: GHSA-cx28-75q4-x26q, CVE-2026-113717, BIT-virtualenv-2026-113717, PYSEC-2026-4376 Fix: Upgrade to 21.14.9 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 142
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "fadb224e5048e6a0e8ed4ea21a0ad717d4f6e2223fec23a0928dac4a1009e5d7"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "no-hashes",
+          "ruleIndex": 79,
+          "level": "note",
+          "message": {
+            "text": "None of the 55 requirements in this file have --hash values Hashes make pip refuse a file that differs from the one you tested, even if the index or a mirror is compromised. Fix: pip-compile --generate-hashes or uv pip compile --generate-hashes adds them."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/flask-2.0.0-requirements-dev.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "3ba347741cbbd5a21384108a2ea2d24870d2562acdd9f290ccaef040944598a3"
+          },
+          "properties": {
+            "severity": "info",
+            "package": "",
+            "check": "hygiene"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "lockguard",
+          "version": "0.1.0",
+          "semanticVersion": "0.1.0",
+          "informationUri": "https://github.com/IamSaketKukatkar/lockguard",
+          "rules": [
+            {
+              "id": "not-on-pypi",
+              "name": "PackageNotOnPypi",
+              "shortDescription": {
+                "text": "Package not on PyPI"
+              },
+              "fullDescription": {
+                "text": "The package does not exist on PyPI: possible dependency confusion."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "The package does not exist on PyPI: possible dependency confusion."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "pypi"
+                ],
+                "precision": "medium",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://pypi.org/project/reqeusts/"
+            },
+            {
+              "id": "typosquat",
+              "name": "PossibleTyposquat",
+              "shortDescription": {
+                "text": "Possible typosquat"
+              },
+              "fullDescription": {
+                "text": "The name is very close to a popular package but is not it."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "If you meant requests, change the name. Otherwise, check this package before trusting it."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "typosquat"
+                ],
+                "precision": "medium",
+                "security-severity": "8.0"
+              },
+              "helpUri": "https://pypi.org/project/requests/"
+            },
+            {
+              "id": "GHSA-9hjg-9r4m-mvj7",
+              "name": "Ghsa9hjg9r4mMvj7",
+              "shortDescription": {
+                "text": "requests 2.32.3: Requests vulnerable to .netrc credentials leak via malicious URLs"
+              },
+              "fullDescription": {
+                "text": "Requests vulnerable to .netrc credentials leak via malicious URLs (requests 2.33.0 fixes all 2 advisories found for 2.32.3.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.32.4 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-9hjg-9r4m-mvj7"
+            },
+            {
+              "id": "GHSA-gc5v-m9x4-r6x2",
+              "name": "GhsaGc5vM9x4R6x2",
+              "shortDescription": {
+                "text": "requests 2.32.3: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function"
+              },
+              "fullDescription": {
+                "text": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function (requests 2.33.0 fixes all 2 advisories found for 2.32.3.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.33.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2"
+            },
+            {
+              "id": "unpinned",
+              "name": "UnpinnedRequirement",
+              "shortDescription": {
+                "text": "Unpinned requirement"
+              },
+              "fullDescription": {
+                "text": "The requirement has no version constraint."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Pin it, for example reqeusts==<version you tested>, in a lock file."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "hygiene"
+                ],
+                "precision": "medium",
+                "security-severity": "2.0"
+              }
+            },
+            {
+              "id": "no-hashes",
+              "name": "NoHashes",
+              "shortDescription": {
+                "text": "No hashes"
+              },
+              "fullDescription": {
+                "text": "Requirements have no --hash values."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "pip-compile --generate-hashes or uv pip compile --generate-hashes adds them."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "hygiene"
+                ],
+                "precision": "medium"
+              }
+            },
+            {
+              "id": "not-checked",
+              "name": "NotChecked",
+              "shortDescription": {
+                "text": "Not checked"
+              },
+              "fullDescription": {
+                "text": "URL, path or editable requirement that lockguard cannot check."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "URL, path or editable requirement that lockguard cannot check."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "input"
+                ],
+                "precision": "medium"
+              }
+            }
+          ]
+        }
+      },
+      "automationDetails": {
+        "id": "lockguard/"
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "toolExecutionNotifications": []
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "not-on-pypi",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "reqeusts does not exist on PyPI Either the name is misspelled, the package was removed, or it lives on a private index. If it is private, reserve the name on PyPI or pin the index, otherwise someone else may upload a package with this name (dependency confusion)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "f5a6acfbf481f47e6f8fb906a14e1df74412f834740df8c590fd00cadb200a0f"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "reqeusts",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "typosquat",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "reqeusts looks like a misspelling of requests 'reqeusts' looks like 'requests' (#8 most downloaded on PyPI): letters 'ue' swapped to 'eu'. The name is not on PyPI, so someone may be able to register it. Fix: If you meant requests, change the name. Otherwise, check this package before trusting it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "9f74a62b5cdb0830e6cfb203663e944f81fff7559579d6861e6c83b1f42e78d9"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "reqeusts",
+            "check": "typosquat"
+          }
+        },
+        {
+          "ruleId": "not-on-pypi",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "python-dateutils does not exist on PyPI Either the name is misspelled, the package was removed, or it lives on a private index. If it is private, reserve the name on PyPI or pin the index, otherwise someone else may upload a package with this name (dependency confusion)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "ac2cf41e572a576f2ff773aaca67f34fe5f7ccce3de0b5b4b6cc77cda126e0f8"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "python-dateutils",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "typosquat",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "python-dateutils looks like a misspelling of python-dateutil 'python-dateutils' looks like 'python-dateutil' (#13 most downloaded on PyPI): extra 's' at position 16. The name is not on PyPI, so someone may be able to register it. Fix: If you meant python-dateutil, change the name. Otherwise, check this package before trusting it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "ed5ab2ceab9574c729c975e9cfe5bdceb3fafc7738a52f5bf70344a8e29e639a"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "python-dateutils",
+            "check": "typosquat"
+          }
+        },
+        {
+          "ruleId": "not-on-pypi",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "colourama does not exist on PyPI Either the name is misspelled, the package was removed, or it lives on a private index. If it is private, reserve the name on PyPI or pin the index, otherwise someone else may upload a package with this name (dependency confusion)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "386da41fe89491cee41f92221bf90d1faf21a98aa0c63554f4d7fdb182ab97bf"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "colourama",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "typosquat",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "colourama looks like a misspelling of colorama 'colourama' looks like 'colorama' (#123 most downloaded on PyPI): extra 'u' at position 5. The name is not on PyPI, so someone may be able to register it. Fix: If you meant colorama, change the name. Otherwise, check this package before trusting it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c033576ec63963d00a65ee6b91786e67c74976699a87a2bfd69608618e64231e"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "colourama",
+            "check": "typosquat"
+          }
+        },
+        {
+          "ruleId": "not-on-pypi",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "djang0 does not exist on PyPI Either the name is misspelled, the package was removed, or it lives on a private index. If it is private, reserve the name on PyPI or pin the index, otherwise someone else may upload a package with this name (dependency confusion)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "e2c006b7418205bfa4c8b0e6b5c268237f9cd1e2be0bb5997410f21fbb4be3a0"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "djang0",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "typosquat",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "djang0 looks like a misspelling of django 'djang0' looks like 'django' (#462 most downloaded on PyPI): 'o' written as look-alike '0'. The name is not on PyPI, so someone may be able to register it. Fix: If you meant django, change the name. Otherwise, check this package before trusting it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "d685b4e378a46021e2515be014eff4fc2012b006b1c2c1f69b8a600d4a4b6e9b"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "djang0",
+            "check": "typosquat"
+          }
+        },
+        {
+          "ruleId": "not-on-pypi",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "urlib3 does not exist on PyPI Either the name is misspelled, the package was removed, or it lives on a private index. If it is private, reserve the name on PyPI or pin the index, otherwise someone else may upload a package with this name (dependency confusion)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "f62d7f2118012a1ed5467241993b1310ce2424774a4854587f87b43b5c0b20f1"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urlib3",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "typosquat",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "urlib3 looks like a misspelling of urllib3 'urlib3' looks like 'urllib3' (#6 most downloaded on PyPI): missing 'l' at position 3. The name is not on PyPI, so someone may be able to register it. Fix: If you meant urllib3, change the name. Otherwise, check this package before trusting it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7de927fc448e6eae622b05504f5ccca100d67f0f0735e5618f5016ca56bd6e0f"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "urlib3",
+            "check": "typosquat"
+          }
+        },
+        {
+          "ruleId": "not-on-pypi",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "setup-tools does not exist on PyPI Either the name is misspelled, the package was removed, or it lives on a private index. If it is private, reserve the name on PyPI or pin the index, otherwise someone else may upload a package with this name (dependency confusion)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "fe5ad2d9e04756b9b0854be6133ce0620850ed276effab23f564c2d30245cb61"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "setup-tools",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "typosquat",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "setup-tools looks like a misspelling of setuptools 'setup-tools' looks like 'setuptools' (#20 most downloaded on PyPI): same letters, only the '-', '_' or '.' separators differ. The name is not on PyPI, so someone may be able to register it. Fix: If you meant setuptools, change the name. Otherwise, check this package before trusting it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "f14353ea0d4b7de84cd0a103c09f0701c581d7847f9dc8661a78b67c4bd8c94b"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "setup-tools",
+            "check": "typosquat"
+          }
+        },
+        {
+          "ruleId": "GHSA-9hjg-9r4m-mvj7",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "requests 2.32.3: Requests vulnerable to .netrc credentials leak via malicious URLs Requests vulnerable to .netrc credentials leak via malicious URLs (requests 2.33.0 fixes all 2 advisories found for 2.32.3.) IDs: GHSA-9hjg-9r4m-mvj7, CVE-2024-47081, PYSEC-2026-1872 Fix: Upgrade to 2.32.4 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "30e9c04730301e0d8d8066d3555c18fbffafb61eab3bf7fd08c39fc1e35c8b16"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "requests",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-gc5v-m9x4-r6x2",
+          "ruleIndex": 3,
+          "level": "warning",
+          "message": {
+            "text": "requests 2.32.3: Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function (requests 2.33.0 fixes all 2 advisories found for 2.32.3.) IDs: GHSA-gc5v-m9x4-r6x2, CVE-2026-25645, PYSEC-2026-2275 Fix: Upgrade to 2.33.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "21770fe237819e97cf6d89942682c8048d640a26934f37aa88acd3738ff4db03"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "requests",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "unpinned",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "reqeusts has no version constraint Any future release, including a broken or malicious one, will be installed. lockguard cannot check vulnerabilities exactly without a pinned version. Fix: Pin it, for example reqeusts==<version you tested>, in a lock file."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "6c8fcb34622bfa267f3721f2c7ac89a82b9ae01fbce7c26df688567b157dc156"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "reqeusts",
+            "check": "hygiene"
+          }
+        },
+        {
+          "ruleId": "unpinned",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "python-dateutils has no version constraint Any future release, including a broken or malicious one, will be installed. lockguard cannot check vulnerabilities exactly without a pinned version. Fix: Pin it, for example python-dateutils==<version you tested>, in a lock file."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 6
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "facb23f081e04ffe5fbcdc8e7b223914b6baef5008589ebabdbb6fef947e2d6d"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "python-dateutils",
+            "check": "hygiene"
+          }
+        },
+        {
+          "ruleId": "unpinned",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "colourama has no version constraint Any future release, including a broken or malicious one, will be installed. lockguard cannot check vulnerabilities exactly without a pinned version. Fix: Pin it, for example colourama==<version you tested>, in a lock file."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "2d6b433c85038ae1a9d71238b7ecfecc97384160f9ad49cbb4bf06c7189a209e"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "colourama",
+            "check": "hygiene"
+          }
+        },
+        {
+          "ruleId": "unpinned",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "djang0 has no version constraint Any future release, including a broken or malicious one, will be installed. lockguard cannot check vulnerabilities exactly without a pinned version. Fix: Pin it, for example djang0==<version you tested>, in a lock file."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 8
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "a11c1f77d049c35e9b662f00c5d712a53883f15c794304d0cae6a8145c61a80d"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "djang0",
+            "check": "hygiene"
+          }
+        },
+        {
+          "ruleId": "unpinned",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "urlib3 has no version constraint Any future release, including a broken or malicious one, will be installed. lockguard cannot check vulnerabilities exactly without a pinned version. Fix: Pin it, for example urlib3==<version you tested>, in a lock file."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "1b58be8b8170609fffa6a0a5a5af59f2f7c58e72cab480eba28576ab4f8bce9e"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "urlib3",
+            "check": "hygiene"
+          }
+        },
+        {
+          "ruleId": "unpinned",
+          "ruleIndex": 4,
+          "level": "note",
+          "message": {
+            "text": "setup-tools has no version constraint Any future release, including a broken or malicious one, will be installed. lockguard cannot check vulnerabilities exactly without a pinned version. Fix: Pin it, for example setup-tools==<version you tested>, in a lock file."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "693636bc76a88042d2521079b9926a651caf4a52e289081fe3907891a31dc738"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "setup-tools",
+            "check": "hygiene"
+          }
+        },
+        {
+          "ruleId": "no-hashes",
+          "ruleIndex": 5,
+          "level": "note",
+          "message": {
+            "text": "None of the 7 requirements in this file have --hash values Hashes make pip refuse a file that differs from the one you tested, even if the index or a mirror is compromised. Fix: pip-compile --generate-hashes or uv pip compile --generate-hashes adds them."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "d6af9064b37f8cc9ad0a5f5734ed81272d6c0013a156ceb9f5f1b84759ee5c1a"
+          },
+          "properties": {
+            "severity": "info",
+            "package": "",
+            "check": "hygiene"
+          }
+        },
+        {
+          "ruleId": "not-checked",
+          "ruleIndex": 6,
+          "level": "note",
+          "message": {
+            "text": "Editable requirement not checked lockguard only checks packages that come from PyPI. Source: git+https://github.com/pallets/click.git#egg=click"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/typo-demo.txt",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7bbbb1794e7ae2233d2750c28043e752fd5597051baf6b2605fb80a322100964"
+          },
+          "properties": {
+            "severity": "info",
+            "package": "click",
+            "check": "input"
+          }
+        }
+      ]
+    }
+  ]
+}

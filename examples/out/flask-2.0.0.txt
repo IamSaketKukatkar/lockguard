@@ -1,0 +1,183 @@
+lockguard 0.1.0: 1 input(s), 55 dependencies, 80 findings (9.904 s)
+  inputs/flask-2.0.0-requirements-dev.txt [requirements] 55 dependencies
+
+CRITICAL (2)
+  inputs/flask-2.0.0-requirements-dev.txt:19  certifi 2020.12.5          GHSA-6q48-6c7w-9gw2 (CVE-2026-144304)
+      certifi bundles emSign root CAs with compromised intermediate CA keys
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-rqc4-2hc7-8c8v (CVE-2024-53899, CVSS 9.8)
+      virtualenv allows command injection through activation scripts for a virtual environment
+
+HIGH (22)
+  inputs/flask-2.0.0-requirements-dev.txt:19  certifi 2020.12.5          GHSA-xqr8-7jwr-rhp7 (CVE-2023-37920, CVSS 7.5)
+      Removal of e-Tugra root certificate
+  inputs/flask-2.0.0-requirements-dev.txt:19  certifi 2020.12.5          PYSEC-2024-230 (CVE-2024-39689, CVSS 7.5)
+      Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates...
+  inputs/flask-2.0.0-requirements-dev.txt:41  idna 2.10                  GHSA-jjg7-2v4v-x38h (CVE-2024-3651, CVSS 7.5)
+      Internationalized Domain Names in Applications (IDNA) vulnerable to denial of service from specially crafte...
+  inputs/flask-2.0.0-requirements-dev.txt:47  jinja2 2.11.3              GHSA-q2x7-8rv6-6q7h (CVE-2024-56326, CVSS 7.8)
+      Jinja has a sandbox breakout through indirect reference to format method
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-2xpw-w6gg-jr37 (CVE-2025-66471)
+      urllib3 streaming API improperly handles highly compressed data
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-38jv-5279-wg99 (CVE-2026-21441, CVSS 7.5)
+      Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-8988-9cw3-xx77 (CVE-2026-97687)
+      urllib3: HTTPS proxy TLS configuration may be ignored or overridden
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-gm62-xv2j-4w53 (CVE-2025-66418)
+      urllib3 allows an unbounded number of links in the decompression chain
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-q2q7-5pp4-w6pg (CVE-2021-33503, CVSS 7.5)
+      Catastrophic backtracking in URL authority parser when passed URL containing many @ characters
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-v845-jxx5-vc9f (CVE-2023-43804, CVSS 8.1)
+      `Cookie` HTTP header isn't stripped on cross-origin redirects
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-vxq7-64xx-v4gw (CVE-2026-97689)
+      urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-394h-qwmc-48pf (CVE-2026-113718)
+      virtualenv: Xonsh activation literals depend on the script decoding codec
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-5vjq-rrrf-7h2q (CVE-2026-113726, CVSS 7.8)
+      virtualenv activate runs commands from the environment name in zsh with PROMPT_SUBST
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-6w3r-xr62-4xcp (CVE-2026-113723, CVSS 7.8)
+      virtualenv: Bash prompt values can change meaning under older compatibility modes
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-94p9-xgh2-xp45 (CVE-2026-102930)
+      virtualenv: Downloaded seed wheels (pip/setuptools) are not integrity-checked before use
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-c947-3pg5-gm8q (CVE-2026-113732, CVSS 7.8)
+      virtualenv activate.fish runs commands from a path or prompt with a backslash before a quote
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-c978-59m8-c77v (CVE-2026-113722, CVSS 7.8)
+      virtualenv: Generated POSIX console launchers interpret destination paths as shell syntax
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-fc2g-4w5p-6whm (CVE-2026-113720, CVSS 7.3)
+      virtualenv: Seeded files retain permissions from an older cache
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-p58f-9548-mpm2 (CVE-2026-102925, CVSS 7.8)
+      virtualenv bash and fish activation scripts execute commands embedded in paths
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-qmx5-4p3x-wvqf (CVE-2026-113715, CVSS 8.4)
+      virtualenv: Venv configuration readback can reinterpret path boundaries
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-vxj4-q4g9-crj7 (CVE-2026-113725, CVSS 7.8)
+      virtualenv bash activate runs commands from an environment name with a backslash before $
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-x78j-v8h9-3j2q (CVE-2026-102937)
+      virtualenv: Command injection via --prompt in activate.bat (batch activator)
+
+MEDIUM (30)
+  inputs/flask-2.0.0-requirements-dev.txt:19  certifi 2020.12.5          GHSA-43fp-rhv2-5gv8 (CVE-2022-23491, CVSS 6.8)
+      Certifi removing TrustCor root certificate
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-22wc-j8c9-7gxg (CVE-2026-144395, CVSS 4.4)
+      filelock: ReadWriteLock can overwrite victim-owned files through a directory swap
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-69hj-f68j-2879 (CVE-2026-112909, CVSS 6.1)
+      filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lo...
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-c7vg-7rqj-fjhq (CVE-2026-144340, CVSS 4.7)
+      filelock: Untrusted lock waits can stall release of private async locks
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-cx2x-xp53-fq3w (CVE-2026-144335, CVSS 4.7)
+      filelock: Failed async lock construction disables fork resets for other locks
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-fmp2-7mgr-gp5h (CVE-2026-144334, CVSS 4.7)
+      filelock: Planted Windows path prevents private soft-lock recovery
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-qmgc-5h2g-mvrw (CVE-2026-22701, CVSS 5.3)
+      filelock Time-of-Check-Time-of-Use (TOCTOU) Symlink Vulnerability in SoftFileLock
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-w853-jp5j-5j7f (CVE-2025-68146, CVSS 6.3)
+      filelock has a TOCTOU race condition which allows symlink attacks during lock file creation
+  inputs/flask-2.0.0-requirements-dev.txt:41  idna 2.10                  GHSA-65pc-fj4g-8rjx (CVE-2026-45409, CVSS 5.3)
+      Internationalized Domain Names in Applications (IDNA): Specially crafted inputs to idna.encode() can bypass...
+  inputs/flask-2.0.0-requirements-dev.txt:47  jinja2 2.11.3              GHSA-cpwx-vrp4-4pq7 (CVE-2025-27516)
+      Jinja2 vulnerable to sandbox breakout through attr filter selecting format method
+  inputs/flask-2.0.0-requirements-dev.txt:47  jinja2 2.11.3              GHSA-h5c8-rqwp-cp95 (CVE-2024-22195, CVSS 5.4)
+      Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter
+  inputs/flask-2.0.0-requirements-dev.txt:47  jinja2 2.11.3              GHSA-h75v-3vvj-5mfj (CVE-2024-34064, CVSS 5.4)
+      Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter
+  inputs/flask-2.0.0-requirements-dev.txt:81  pygments 2.9.0             GHSA-mrwq-x4v8-fh7p (CVE-2022-40896, CVSS 5.5)
+      Pygments vulnerable to ReDoS
+  inputs/flask-2.0.0-requirements-dev.txt:87  pytest 6.2.4               GHSA-6w46-j5rx-g56g (CVE-2025-71176, CVSS 6.8)
+      pytest has vulnerable tmpdir handling
+  inputs/flask-2.0.0-requirements-dev.txt:89  python-dotenv 0.17.1       GHSA-mf9w-mj56-hr94 (CVE-2026-28684, CVSS 6.6)
+      python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback
+  inputs/flask-2.0.0-requirements-dev.txt:95  requests 2.25.1            GHSA-9hjg-9r4m-mvj7 (CVE-2024-47081, CVSS 5.3)
+      Requests vulnerable to .netrc credentials leak via malicious URLs
+  inputs/flask-2.0.0-requirements-dev.txt:95  requests 2.25.1            GHSA-9wx4-h78v-vm56 (CVE-2024-35195, CVSS 5.6)
+      Requests `Session` object does not verify requests after making first request with verify=False
+  inputs/flask-2.0.0-requirements-dev.txt:95  requests 2.25.1            GHSA-gc5v-m9x4-r6x2 (CVE-2026-25645, CVSS 5.5)
+      Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function
+  inputs/flask-2.0.0-requirements-dev.txt:95  requests 2.25.1            GHSA-j8r2-6x86-q33q (CVE-2023-32681, CVSS 6.1)
+      Unintended leak of Proxy-Authorization header in requests
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-34jh-p97f-mpxf (CVE-2024-37891, CVSS 4.4)
+      urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-g4mx-q9vg-27p4 (CVE-2023-45803, CVSS 4.2)
+      urllib3's request body not stripped after redirect from 303 status changes request method to GET
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-pq67-6m6q-mj2v (CVE-2025-50181, CVSS 5.3)
+      urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4             GHSA-qccp-gfcp-xxvc (CVE-2026-44431, CVSS 5.3)
+      urllib3: Sensitive headers forwarded across origins in proxied low-level redirects
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-43mp-35q3-x3fq (CVE-2026-113724, CVSS 4.5)
+      virtualenv: Deletion recovery can change a symlink target's mode
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-558c-9hv2-4prj (CVE-2026-113721, CVSS 4.5)
+      virtualenv: Generated files can follow existing destination links
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-597g-3phw-6986 (CVE-2026-22702, CVSS 4.5)
+      virtualenv Has TOCTOU Vulnerabilities in Directory Creation
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-9h9j-4vrj-gf7g (CVE-2026-102938)
+      virtualenv writes prompt values into pyvenv.cfg without sanitizing line boundaries, allowing configuration...
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-cw65-gx24-rc82 (CVE-2026-113716, CVSS 4.5)
+      virtualenv: Builtin creation follows linked environment directories
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-hhxq-47xx-j5xx (CVE-2026-113719, CVSS 4.5)
+      virtualenv: Seed replacement does not contain metadata deletion paths
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          PYSEC-2026-4372 (CVE-2026-113713, CVSS 6.0)
+      virtualenv is a tool for creating isolated virtual python environments. From 21.14.8 until 21.14.10, the ap...
+
+LOW (25)
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-57mc-wxv7-332q (CVE-2026-144339, CVSS 2.5)
+      filelock: Read-handle oplock stalls unrelated async tasks on Windows
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-5qxg-3g64-7g62 (CVE-2026-144338, CVSS 3.3)
+      filelock: Shared-directory entries delay read-write locks beyond timeout
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-6hxh-7x44-pwfg (CVE-2026-144389, CVSS 2.5)
+      filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-6w8w-m5rc-xhvp (CVE-2026-144403, CVSS 2.5)
+      filelock: Mixed strict and soft locks can overlap after foreign sentinel removal
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-7mx6-8qvh-pvc4 (CVE-2026-144382, CVSS 3.6)
+      filelock: Linux overflow UID can admit attacker-owned lock trees
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-8f2v-28m2-26xx (CVE-2026-144388, CVSS 2.5)
+      filelock: Temporary-directory exhaustion can expose files through strict lock publication
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-8gxc-gmm5-cjc4 (CVE-2026-144383, CVSS 3.6)
+      filelock: Failed async release can unlock under a later holder
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-f37p-fqrx-f498 (CVE-2026-144392, CVSS 3.3)
+      filelock: Read-only oplock can hold strict lock acquisition past its timeout
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-f65c-c2qh-wf3m (CVE-2026-144333, CVSS 3.3)
+      filelock: Planted claims delay bounded StrictSoftFileLock acquires
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-fff3-xpx8-wvvv (CVE-2026-144394, CVSS 2.2)
+      filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-gqj6-5294-r46r (CVE-2026-144381, CVSS 3.6)
+      filelock: Strict soft lock can chmod unrelated directory
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-h4mc-mqxc-5vrm (CVE-2026-144384, CVSS 2.5)
+      filelock: Soft locks admit overlapping holders with a foreign procfs mount
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-hjx8-83j4-9x3q (CVE-2026-144353, CVSS 3.3)
+      filelock: ReadWriteLock can delete a private file from a leftover SQLite journal
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-j77v-qg7h-37qr (CVE-2026-144387, CVSS 3.3)
+      filelock: SoftReadWriteLock timeout overrun on growing generation log
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-jcqr-c9r9-vgjh (CVE-2026-144342, CVSS 2.5)
+      filelock: Read-only local account can stall strict lock acquisition on Windows
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-jw9g-h6rh-jp8v (CVE-2026-144393, CVSS 2.5)
+      filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-q5j8-xrw5-8mhf (CVE-2026-144391, CVSS 3.6)
+      filelock: Writable strict sentinel can admit a soft lock beside its holder
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-qg3h-xpfc-449f (CVE-2026-144336, CVSS 3.3)
+      filelock: Crafted lock database delays free ReadWriteLock acquisition
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-qhq2-c99f-cqjv (CVE-2026-144404, CVSS 3.3)
+      filelock: Read-only handles can strand strict lock claims on Windows
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-v72p-9mx4-gh3c (CVE-2026-144352, CVSS 3.6)
+      filelock: ReadWriteLock write holds overlap on read-only SQLite header
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-vggp-mrgc-7g8j (CVE-2026-144385, CVSS 3.6)
+      filelock: ReadWriteLock write holds overlap after WAL header race
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12            GHSA-x3f4-g3q6-f985 (CVE-2026-144386, CVSS 2.5)
+      filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse
+  inputs/flask-2.0.0-requirements-dev.txt:81  pygments 2.9.0             GHSA-5239-wwwm-4pmq (CVE-2026-4539, CVSS 3.3)
+      Pygments has Regular Expression Denial of Service (ReDoS) due to Inefficient Regex for GUID Matching
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-494p-63j8-28p3 (CVE-2026-113714)
+      virtualenv: Downloaded wheel selection and caching precede verification
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6          GHSA-cx28-75q4-x26q (CVE-2026-113717)
+      virtualenv: Pip seeding with download omits wheel digest verification
+
+Upgrades that fix every advisory found:
+  inputs/flask-2.0.0-requirements-dev.txt:33  filelock 3.0.12: upgrade to 4.3.0 (29 advisories, worst medium)
+  inputs/flask-2.0.0-requirements-dev.txt:142 virtualenv 20.4.6: upgrade to 21.14.10 (21 advisories, worst critical)
+  inputs/flask-2.0.0-requirements-dev.txt:140 urllib3 1.26.4: upgrade to 2.8.0 (11 advisories, worst high)
+  inputs/flask-2.0.0-requirements-dev.txt:19  certifi 2020.12.5: upgrade to 2026.10.18 (4 advisories, worst critical)
+  inputs/flask-2.0.0-requirements-dev.txt:47  jinja2 2.11.3: upgrade to 3.1.6 (4 advisories, worst high)
+  inputs/flask-2.0.0-requirements-dev.txt:95  requests 2.25.1: upgrade to 2.33.0 (4 advisories, worst medium)
+  inputs/flask-2.0.0-requirements-dev.txt:41  idna 2.10: upgrade to 3.15 (2 advisories, worst high)
+  inputs/flask-2.0.0-requirements-dev.txt:81  pygments 2.9.0: upgrade to 2.20.0 (2 advisories, worst medium)
+  inputs/flask-2.0.0-requirements-dev.txt:87  pytest 6.2.4: upgrade to 9.0.3 (1 advisory, worst medium)
+  inputs/flask-2.0.0-requirements-dev.txt:89  python-dotenv 0.17.1: upgrade to 1.2.2 (1 advisory, worst medium)
+
+Summary: critical 2, high 22, medium 30, low 25, info 1
+(1 finding(s) below 'low' not shown; use --min-severity info)

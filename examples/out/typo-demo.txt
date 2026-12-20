@@ -1,0 +1,72 @@
+lockguard 0.1.0: 1 input(s), 8 dependencies, 22 findings (1.912 s)
+  inputs/typo-demo.txt [requirements] 8 dependencies
+
+HIGH (12)
+  inputs/typo-demo.txt:5  reqeusts                   not-on-pypi
+      reqeusts does not exist on PyPI
+  inputs/typo-demo.txt:5  reqeusts                   typosquat
+      reqeusts looks like a misspelling of requests
+      fix: If you meant requests, change the name. Otherwise, check this package before trusting it.
+  inputs/typo-demo.txt:6  python-dateutils           not-on-pypi
+      python-dateutils does not exist on PyPI
+  inputs/typo-demo.txt:6  python-dateutils           typosquat
+      python-dateutils looks like a misspelling of python-dateutil
+      fix: If you meant python-dateutil, change the name. Otherwise, check this package before trusting it.
+  inputs/typo-demo.txt:7  colourama                  not-on-pypi
+      colourama does not exist on PyPI
+  inputs/typo-demo.txt:7  colourama                  typosquat
+      colourama looks like a misspelling of colorama
+      fix: If you meant colorama, change the name. Otherwise, check this package before trusting it.
+  inputs/typo-demo.txt:8  djang0                     not-on-pypi
+      djang0 does not exist on PyPI
+  inputs/typo-demo.txt:8  djang0                     typosquat
+      djang0 looks like a misspelling of django
+      fix: If you meant django, change the name. Otherwise, check this package before trusting it.
+  inputs/typo-demo.txt:9  urlib3                     not-on-pypi
+      urlib3 does not exist on PyPI
+  inputs/typo-demo.txt:9  urlib3                     typosquat
+      urlib3 looks like a misspelling of urllib3
+      fix: If you meant urllib3, change the name. Otherwise, check this package before trusting it.
+  inputs/typo-demo.txt:10 setup-tools                not-on-pypi
+      setup-tools does not exist on PyPI
+  inputs/typo-demo.txt:10 setup-tools                typosquat
+      setup-tools looks like a misspelling of setuptools
+      fix: If you meant setuptools, change the name. Otherwise, check this package before trusting it.
+
+MEDIUM (2)
+  inputs/typo-demo.txt:4  requests 2.32.3            GHSA-9hjg-9r4m-mvj7 (CVE-2024-47081, CVSS 5.3)
+      Requests vulnerable to .netrc credentials leak via malicious URLs
+  inputs/typo-demo.txt:4  requests 2.32.3            GHSA-gc5v-m9x4-r6x2 (CVE-2026-25645, CVSS 5.5)
+      Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function
+
+LOW (6)
+  inputs/typo-demo.txt:5  reqeusts                   unpinned
+      reqeusts has no version constraint
+      fix: Pin it, for example reqeusts==<version you tested>, in a lock file.
+  inputs/typo-demo.txt:6  python-dateutils           unpinned
+      python-dateutils has no version constraint
+      fix: Pin it, for example python-dateutils==<version you tested>, in a lock file.
+  inputs/typo-demo.txt:7  colourama                  unpinned
+      colourama has no version constraint
+      fix: Pin it, for example colourama==<version you tested>, in a lock file.
+  inputs/typo-demo.txt:8  djang0                     unpinned
+      djang0 has no version constraint
+      fix: Pin it, for example djang0==<version you tested>, in a lock file.
+  inputs/typo-demo.txt:9  urlib3                     unpinned
+      urlib3 has no version constraint
+      fix: Pin it, for example urlib3==<version you tested>, in a lock file.
+  inputs/typo-demo.txt:10 setup-tools                unpinned
+      setup-tools has no version constraint
+      fix: Pin it, for example setup-tools==<version you tested>, in a lock file.
+
+INFO (2)
+  inputs/typo-demo.txt:4  -                          no-hashes
+      None of the 7 requirements in this file have --hash values
+      fix: pip-compile --generate-hashes or uv pip compile --generate-hashes adds them.
+  inputs/typo-demo.txt:11 click                      not-checked
+      Editable requirement not checked
+
+Upgrades that fix every advisory found:
+  inputs/typo-demo.txt:4  requests 2.32.3: upgrade to 2.33.0 (2 advisories, worst medium)
+
+Summary: critical 0, high 12, medium 2, low 6, info 2

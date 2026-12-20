@@ -1,0 +1,202 @@
+lockguard 0.1.0: 4 input(s), 30 dependencies, 119 findings (12.781 s)
+  inputs/owner-repos/perfgate/pyproject.toml [pyproject] 3 dependencies
+  inputs/owner-repos/receipts/pyproject.toml [pyproject] 7 dependencies
+  inputs/owner-repos/retrace/pyproject.toml [pyproject] 12 dependencies
+  inputs/owner-repos/veil/pyproject.toml [pyproject] 8 dependencies
+
+HIGH (27)
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-42gh-23hr-vphw (CVE-2026-119206)
+      pypdf has possible long runtimes when retrieving page labels
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-4vqv-7265-gm2w (CVE-2026-119207)
+      pypdf has possible large memory usage for exceptions in strict mode
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-5849-834g-hvw5 (CVE-2026-119203)
+      pypdf has possible infinite loop when hitting EOF in standard xref table during trailer search
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-5jq2-8x83-x246 (CVE-2026-102994)
+      pypdf: Possible long runtimes/large memory usage when parsing indirect objects
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-5xf7-4p34-54qr (CVE-2026-59936)
+      pypdf: Possible infinite loop for not terminated inline images
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-62m5-6wh8-28x7 (CVE-2026-119208)
+      pypdf has possible long runtimes/large memory usage for encrypted PDF files
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-6c7f-9265-g8fw (CVE-2026-115572)
+      pypdf: Possible long runtimes for repeated references to the same missing object
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-cggf-277g-3q54 (CVE-2026-119204)
+      pypdf has possible large memory usage when parsing page tree
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-fp3h-c4fm-7vvf (CVE-2026-102995)
+      pypdf: Possible large memory usage for large /ToUnicode streams (Follow-up 2)
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-g867-7843-wf8q (CVE-2026-59935)
+      pypdf: Possible infinite loop for not terminated inline images (ASCII85 and ASCIIHex filter)
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-g9cg-prrw-2r8q (CVE-2026-102996)
+      pypdf: Possible large memory usage when parsing font data
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-gmh7-3g9r-mjh5 (CVE-2026-115580)
+      pypdf: Possible long runtimes for large xref table header limits
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-jr96-gvgh-j3r4 (CVE-2026-115585)
+      pypdf: Possible long runtimes for repeated malformed cross-reference entries (Follow-up)
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-jw7q-gvrg-4vj3 (CVE-2026-102997)
+      pypdf: Possible long runtimes for partially malformed FlateDecode streams (Follow-up)
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-mfr5-77xh-9j7h (CVE-2026-119205)
+      pypdf has possible infinite loop when cloning dictionaries
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-php9-fj8v-98fj (CVE-2026-102998)
+      pypdf: Possible long runtimes when generating appearance streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-qv6h-rv94-w285 (CVE-2026-102993)
+      pypdf: Possible large memory usage when retrieving Roman page labels
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-v247-6f48-mgcj (CVE-2026-102999)
+      pypdf: Possible long runtimes with large amount of embedded files
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-w23x-9jrw-r45c (CVE-2026-103000)
+      pypdf: Possible large memory usage when retrieving alphabetical page labels
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-x3rh-gjgm-fmqc (CVE-2026-119209)
+      pypdf has possible large memory usage when parsing cross-reference streams
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-59g5-xgcq-4qw3 (CVE-2024-53981, CVSS 7.5)
+      Denial of service (DoS) via deformation `multipart/form-data` boundary
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-5rvq-cxj2-64vf (CVE-2026-53539, CVSS 7.5)
+      python-multipart: Quadratic-time querystring parsing with semicolon separators causes CPU denial of service
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-pp6c-gr5w-3c5g (CVE-2026-42561, CVSS 7.5)
+      python-multipart has Denial of Service via unbounded multipart part headers
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-wp53-j4wj-2cfg (CVE-2026-24486, CVSS 8.6)
+      Python-Multipart has Arbitrary File Write via Non-Default Configuration
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-537c-gmf6-5ccf (CVSS 7.5)
+      Vulnerable OpenSSL included in cryptography wheels
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-6vqw-3v5j-54x4 (CVE-2024-26130, CVSS 7.5)
+      cryptography NULL pointer dereference with pkcs12.serialize_key_and_certificates when called with a non-mat...
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-jwv3-5hgf-82ww (CVE-2026-69249)
+      python-cryptography: Duplicate self-signed intermediates can cause exponential path-building
+
+MEDIUM (53)
+  inputs/owner-repos/perfgate/pyproject.toml:25 pytest 8.0.0               GHSA-6w46-j5rx-g56g (CVE-2025-71176, CVSS 6.8)
+      pytest has vulnerable tmpdir handling
+  inputs/owner-repos/receipts/pyproject.toml:27 pytest 8.0.0               GHSA-6w46-j5rx-g56g (CVE-2025-71176, CVSS 6.8)
+      pytest has vulnerable tmpdir handling
+  inputs/owner-repos/retrace/pyproject.toml:27  scikit-learn 1.4.0         GHSA-jw8x-6495-233v (CVE-2024-5206, CVSS 5.3)
+      scikit-learn sensitive data leakage vulnerability
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-23w6-3w8w-8484 (CVE-2026-84310)
+      pypdf: Possible long runtimes/large memory usage when retrieving outlines
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-2q4j-m29v-hq73 (CVE-2026-24688)
+      pypdf has possible Infinite Loop when processing outlines/bookmarks
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-39mj-jf6j-2qj3 (CVE-2026-113794)
+      pypdf: Possible infinite loop when hitting EOF in standard xref table
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-3crg-w4f6-42mx (CVE-2026-40260, CVSS 5.3)
+      pypdf: Manipulated XMP metadata entity declarations can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-4pxv-j86v-mhcw (CVE-2026-41313, CVSS 6.5)
+      pypdf: Possible long runtimes for wrong size values in incremental mode
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-52x6-gq3r-vpf4 (CVE-2026-54530)
+      pypdf: Possible infinite loop when retrieving fonts for layout-mode text extraction
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-55h5-xmcq-c37v (CVE-2026-59937)
+      pypdf: Possible long runtimes for repeated malformed cross-reference entries
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-5hgr-hg42-57jg (CVE-2026-49460)
+      pypdf: Inefficient decoding of FlateDecode PNG predictor streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-5qjq-93h5-hrgp (CVE-2026-59938)
+      pypdf: Possible large memory usage for wrong image dimensions
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-6vvc-x485-93v7 (CVE-2026-113789)
+      pypdf: Possible long runtimes/large memory usage when retrieving form fields
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-763m-79hh-57f2 (CVE-2026-84311)
+      pypdf: Possible long runtimes/large memory usage when extracting XForm objects
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-7gw9-cf7v-778f (CVE-2026-41312, CVSS 6.5)
+      pypdf: Manipulated FlateDecode predictor parameters can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-7hfw-26vp-jp8m (CVE-2025-55197)
+      PyPDF's Manipulated FlateDecode streams can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-7mh2-4gg2-979f (CVE-2026-113795)
+      pypdf: Possible large memory usage for streams with multiple filters
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-87mj-5ggw-8qc3 (CVE-2026-33699)
+      pypdf: Possible infinite loop during recovery attempts in DictionaryObject.read_from_stream
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-996q-pr4m-cvgq (CVE-2026-27024)
+      pypdf has a possible infinite loop when processing TreeObject
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-9m86-7pmv-2852 (CVE-2026-28804)
+      pypdf vulnerable to inefficient decoding of ASCIIHexDecode streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-9mvc-8737-8j8h (CVE-2026-27026)
+      pypdf possibly has long runtimes for malformed FlateDecode streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-9mx8-4j7g-633p (CVE-2026-113793)
+      pypdf: Possible infinite loop when removing tree items
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-cgf9-327m-v77c (CVE-2026-113791)
+      pypdf: Possible large memory usage when parsing content streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-cj93-chg6-vgv8 (CVE-2026-48155)
+      pypdf: Possible large memory usage for large offsets for layout mode text
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-f2v5-7jq9-h8cg (CVE-2026-28351)
+      pypdf: Manipulated RunLengthDecode streams can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-f54x-cmq8-qg57 (CVE-2026-113790)
+      pypdf: Possible large memory usage when parsing arrays and dictionaries
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-fc8x-2rww-xw9m (CVE-2026-82398)
+      pypdf: Inefficient handling of non-whitespace inputs in read_until_whitespace
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-fp3f-mc75-235c (CVE-2026-71870)
+      pypdf: Possible large memory usage for large /ToUnicode streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-fwg2-594c-jp42 (CVE-2026-71852)
+      pypdf: Possible long runtimes/large memory usage for large CID font width ranges
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-g9xf-7f8q-9mcj (CVE-2026-54651)
+      pypdf: Possible infinite loop when processing threads/articles in writer
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-hqmh-ppp3-xvm7 (CVE-2026-31826)
+      pypdf: manipulated stream length values can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-j543-4vmf-qm7v (CVE-2026-49461)
+      pypdf: Possible large memory usage for form XObjects during text extraction
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-jfx9-29x2-rv3j (CVE-2025-62708)
+      pypdf can exhaust RAM via manipulated LZWDecode streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-jj6c-8h6c-hppx (CVE-2026-41168, CVSS 5.3)
+      pypdf has long runtimes for wrong size values in cross-reference and object streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-jm82-fx9c-mx94 (CVE-2026-57204)
+      pypdf: Missing stream length values ignore defined limits
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-jp53-mhqp-8xcg (CVE-2026-84309)
+      pypdf: Possible infinite loop for TreeObject.insert_child
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-m2v9-299j-rv96 (CVE-2026-54531)
+      pypdf: Possible infinite loop when processing outlines/bookmarks in writer
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-m449-cwjh-6pw7 (CVE-2025-66019)
+      pypdf's LZWDecode streams be manipulated to exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-qfv9-64jg-mh7p (CVE-2026-113792)
+      pypdf: Possible infinite loop in PdfWriter.find_outline_item
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-qpxp-75px-xjcp (CVE-2026-33123)
+      pypdf has inefficient decoding of array-based streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-vr63-x8vc-m265 (CVE-2025-62707)
+      pypdf possibly loops infinitely when reading DCT inline images without EOF marker
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-wgvp-vg3v-2xq3 (CVE-2026-27025)
+      pypdf has possible long runtimes/large memory usage for large /ToUnicode streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-wjqc-6w8f-h24c (CVE-2026-48735)
+      pypdf: Manipulated XMP metadata streams can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-x284-j5p8-9c5p (CVE-2026-41314, CVSS 6.5)
+      pypdf: Manipulated FlateDecode image dimensions can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-x7hp-r3qg-r3cj (CVE-2026-27888)
+      pypdf: Manipulated FlateDecode XFA streams can exhaust RAM
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-mj87-hwqh-73pj (CVE-2026-40347, CVSS 5.3)
+      python-multipart affected by Denial of Service via large multipart preamble or epilogue data
+  inputs/owner-repos/retrace/pyproject.toml:34  pytest 8.0.0               GHSA-6w46-j5rx-g56g (CVE-2025-71176, CVSS 6.8)
+      pytest has vulnerable tmpdir handling
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-9v9h-cgj8-h64p (CVE-2024-0727, CVSS 5.5)
+      Null pointer dereference in PKCS12 parsing
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-h4gh-qq45-vh27
+      pyca/cryptography has a vulnerable OpenSSL included in cryptography wheels
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-m959-cc7f-wv43 (CVE-2026-34073, CVSS 5.3)
+      cryptography has incomplete DNS name constraint enforcement on peer names
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-r6ph-v2qm-q3c2 (CVE-2026-26007, CVSS 6.5)
+      cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        PYSEC-2026-3554 (CVE-2026-69248)
+      python-cryptography verifier accepts wildcard DNS names allowing escape from permittedSubtrees
+  inputs/owner-repos/veil/pyproject.toml:31     pytest 8.0.0               GHSA-6w46-j5rx-g56g (CVE-2025-71176, CVSS 6.8)
+      pytest has vulnerable tmpdir handling
+
+LOW (9)
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-248m-82v9-q6g6 (CVE-2026-48156, CVSS 3.3)
+      pypdf: Possible long runtimes for zero-only width values in cross-reference streamsuntimes for zero-only wi...
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-2rw7-x74f-jg35 (CVE-2026-27628)
+      pypdf has a possible infinite loop when loading circular /Prev entries in cross-reference streams
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-4f6g-68pf-7vhv (CVE-2026-22691)
+      pypdf has possible long runtimes for malformed startxref
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-4xc4-762w-m6cg (CVE-2026-22690)
+      pypdf has possible long runtimes for missing /Root object with large /Size values
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0                GHSA-5hx5-vpf9-5wcv (CVE-2026-113786)
+      pypdf: Unvalidated JPEG image data loading
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-6jv3-5f52-599m (CVE-2026-53538, CVSS 3.7)
+      python-multipart: Semicolon treated as querystring field separator enables parameter smuggling
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-v9pg-7xvm-68hf (CVE-2026-53540, CVSS 3.7)
+      python-multipart: Negative Content-Length in parse_form buffers the entire body in memory
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9     GHSA-vffw-93wf-4j4q (CVE-2026-53537, CVSS 3.7)
+      python-multipart: Content-Disposition parameter smuggling via RFC 2231/5987 extended parameters
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0        GHSA-79v4-65xg-pq4g (CVE-2024-12797)
+      Vulnerable OpenSSL included in cryptography wheels
+
+Upgrades that fix every advisory found:
+  inputs/owner-repos/retrace/pyproject.toml:28  pypdf 4.0.0: raise the lower bound to >=6.21.4 (67 advisories, worst high)
+  inputs/owner-repos/veil/pyproject.toml:27     cryptography 42.0.0: raise the lower bound to >=49.0.0 (9 advisories, worst high)
+  inputs/owner-repos/retrace/pyproject.toml:30  python-multipart 0.0.9: raise the lower bound to >=0.0.31 (8 advisories, worst high)
+  inputs/owner-repos/perfgate/pyproject.toml:25 pytest 8.0.0: raise the lower bound to >=9.0.3 (1 advisory, worst medium)
+  inputs/owner-repos/receipts/pyproject.toml:27 pytest 8.0.0: raise the lower bound to >=9.0.3 (1 advisory, worst medium)
+  inputs/owner-repos/retrace/pyproject.toml:34  pytest 8.0.0: raise the lower bound to >=9.0.3 (1 advisory, worst medium)
+  inputs/owner-repos/veil/pyproject.toml:31     pytest 8.0.0: raise the lower bound to >=9.0.3 (1 advisory, worst medium)
+  inputs/owner-repos/retrace/pyproject.toml:27  scikit-learn 1.4.0: raise the lower bound to >=1.5.0 (1 advisory, worst medium)
+
+Summary: critical 0, high 27, medium 53, low 9, info 30
+(30 finding(s) below 'low' not shown; use --min-severity info)

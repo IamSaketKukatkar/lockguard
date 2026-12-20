@@ -1,0 +1,93 @@
+lockguard 0.1.0: 2 input(s), 244 dependencies, 39 findings (12.157 s)
+  inputs/pydantic-uv.lock [uv-lock] 167 dependencies
+  inputs/poetry-poetry.lock [poetry-lock] 77 dependencies
+
+HIGH (3)
+  inputs/pydantic-uv.lock:3224   soupsieve 2.9              GHSA-6655-6qjp-jx7x (CVE-2026-126191, CVSS 7.5)
+      Soup Sieve: Exponential ReDoS in selector compilation via \9-run in CSS_ESCAPES/IDENTIFIER
+  inputs/pydantic-uv.lock:3224   soupsieve 2.9              GHSA-mmhr-3c5m-f64f (CVE-2026-126190, CVSS 7.5)
+      Soup Sieve: Polynomial-time denial of service in the descendant combinator
+  inputs/pydantic-uv.lock:3471   virtualenv 21.14.9         GHSA-cx6f-vjhg-g3cc (CVE-2026-115586, CVSS 7.8)
+      virtualenv: Bash activator leaves the --prompt value unescaped in PS1 when promptvars is off, so prompt exp...
+
+MEDIUM (8)
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-22wc-j8c9-7gxg (CVE-2026-144395, CVSS 4.4)
+      filelock: ReadWriteLock can overwrite victim-owned files through a directory swap
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-c7vg-7rqj-fjhq (CVE-2026-144340, CVSS 4.7)
+      filelock: Untrusted lock waits can stall release of private async locks
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-cx2x-xp53-fq3w (CVE-2026-144335, CVSS 4.7)
+      filelock: Failed async lock construction disables fork resets for other locks
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-fmp2-7mgr-gp5h (CVE-2026-144334, CVSS 4.7)
+      filelock: Planted Windows path prevents private soft-lock recovery
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-jcf5-mpj4-xfg8 (CVE-2026-144349, CVSS 4.4)
+      filelock: ReadWriteLock can remove unrelated empty directories
+  inputs/pydantic-uv.lock:3224   soupsieve 2.9              GHSA-4j63-6c4x-wfg4 (CVE-2026-126192)
+      Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time
+  inputs/pydantic-uv.lock:3224   soupsieve 2.9              GHSA-7g44-g9rc-x53w (CVE-2026-126193, CVSS 5.3)
+      Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call...
+  inputs/pydantic-uv.lock:3471   virtualenv 21.14.9         GHSA-4f8h-vr72-p32c (CVE-2026-113713, CVSS 6.0)
+      virtualenv: Temporary app-data can leave dangling seed package links
+
+LOW (27)
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-386w-3w6q-9c53 (CVE-2026-144405, CVSS 2.5)
+      FileLock on Unix lets two processes hold one lock after another user removes the lock file
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-57mc-wxv7-332q (CVE-2026-144339, CVSS 2.5)
+      filelock: Read-handle oplock stalls unrelated async tasks on Windows
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-5qxg-3g64-7g62 (CVE-2026-144338, CVSS 3.3)
+      filelock: Shared-directory entries delay read-write locks beyond timeout
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-69rv-9gxw-r2jh (CVE-2026-144351, CVSS 3.6)
+      filelock: SoftFileLock recovery can admit two holders through a foreign-owned record
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-6hxh-7x44-pwfg (CVE-2026-144389, CVSS 2.5)
+      filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-6w8w-m5rc-xhvp (CVE-2026-144403, CVSS 2.5)
+      filelock: Mixed strict and soft locks can overlap after foreign sentinel removal
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-7mx6-8qvh-pvc4 (CVE-2026-144382, CVSS 3.6)
+      filelock: Linux overflow UID can admit attacker-owned lock trees
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-8f2v-28m2-26xx (CVE-2026-144388, CVSS 2.5)
+      filelock: Temporary-directory exhaustion can expose files through strict lock publication
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-8gxc-gmm5-cjc4 (CVE-2026-144383, CVSS 3.6)
+      filelock: Failed async release can unlock under a later holder
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-f37p-fqrx-f498 (CVE-2026-144392, CVSS 3.3)
+      filelock: Read-only oplock can hold strict lock acquisition past its timeout
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-f65c-c2qh-wf3m (CVE-2026-144333, CVSS 3.3)
+      filelock: Planted claims delay bounded StrictSoftFileLock acquires
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-fff3-xpx8-wvvv (CVE-2026-144394, CVSS 2.2)
+      filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-gqj6-5294-r46r (CVE-2026-144381, CVSS 3.6)
+      filelock: Strict soft lock can chmod unrelated directory
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-gvhc-qmqx-22pq (CVE-2026-144350, CVSS 3.6)
+      filelock: SoftFileLock recovery can admit two holders through a live break name
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-h4mc-mqxc-5vrm (CVE-2026-144384, CVSS 2.5)
+      filelock: Soft locks admit overlapping holders with a foreign procfs mount
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-hjx8-83j4-9x3q (CVE-2026-144353, CVSS 3.3)
+      filelock: ReadWriteLock can delete a private file from a leftover SQLite journal
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-j77v-qg7h-37qr (CVE-2026-144387, CVSS 3.3)
+      filelock: SoftReadWriteLock timeout overrun on growing generation log
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-jcqr-c9r9-vgjh (CVE-2026-144342, CVSS 2.5)
+      filelock: Read-only local account can stall strict lock acquisition on Windows
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-jw9g-h6rh-jp8v (CVE-2026-144393, CVSS 2.5)
+      filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-q5j8-xrw5-8mhf (CVE-2026-144391, CVSS 3.6)
+      filelock: Writable strict sentinel can admit a soft lock beside its holder
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-qg3h-xpfc-449f (CVE-2026-144336, CVSS 3.3)
+      filelock: Crafted lock database delays free ReadWriteLock acquisition
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-qhq2-c99f-cqjv (CVE-2026-144404, CVSS 3.3)
+      filelock: Read-only handles can strand strict lock claims on Windows
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-v72p-9mx4-gh3c (CVE-2026-144352, CVSS 3.6)
+      filelock: ReadWriteLock write holds overlap on read-only SQLite header
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-vggp-mrgc-7g8j (CVE-2026-144385, CVSS 3.6)
+      filelock: ReadWriteLock write holds overlap after WAL header race
+  inputs/poetry-poetry.lock:957  filelock 4.2.9             GHSA-x3f4-g3q6-f985 (CVE-2026-144386, CVSS 2.5)
+      filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse
+  inputs/poetry-poetry.lock:1049 httpx2-jsfetch 1.0         no-source-url
+      httpx2-jsfetch lists no homepage or source code link
+  inputs/pydantic-uv.lock:3462   verspec 0.1.0              no-source-url
+      verspec lists no homepage or source code link
+
+Upgrades that fix every advisory found:
+  inputs/poetry-poetry.lock:957  filelock 4.2.9: upgrade to 4.3.0 (30 advisories, worst medium)
+  inputs/pydantic-uv.lock:3224   soupsieve 2.9: upgrade to 4.0.0 (4 advisories, worst high)
+  inputs/pydantic-uv.lock:3471   virtualenv 21.14.9: upgrade to 21.14.13 (2 advisories, worst high)
+
+Summary: critical 0, high 3, medium 8, low 27, info 1
+(1 finding(s) below 'low' not shown; use --min-severity info)

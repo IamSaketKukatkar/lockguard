@@ -1,0 +1,2146 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "lockguard",
+          "version": "0.1.0",
+          "semanticVersion": "0.1.0",
+          "informationUri": "https://github.com/IamSaketKukatkar/lockguard",
+          "rules": [
+            {
+              "id": "GHSA-6655-6qjp-jx7x",
+              "name": "Ghsa66556qjpJx7x",
+              "shortDescription": {
+                "text": "soupsieve 2.9: Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER"
+              },
+              "fullDescription": {
+                "text": "Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 3.0.2 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6655-6qjp-jx7x"
+            },
+            {
+              "id": "GHSA-mmhr-3c5m-f64f",
+              "name": "GhsaMmhr3c5mF64f",
+              "shortDescription": {
+                "text": "soupsieve 2.9: Soup Sieve: Polynomial-time denial of service in the descendant combinator"
+              },
+              "fullDescription": {
+                "text": "Soup Sieve: Polynomial-time denial of service in the descendant combinator (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 4.0.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-mmhr-3c5m-f64f"
+            },
+            {
+              "id": "GHSA-cx6f-vjhg-g3cc",
+              "name": "GhsaCx6fVjhgG3cc",
+              "shortDescription": {
+                "text": "virtualenv 21.14.9: virtualenv: Bash activator leaves the --prompt value unescaped in PS1 when promptvars is off, so prompt expansion later executes it (regression in 21.14.9)"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Bash activator leaves the --prompt value unescaped in PS1 when promptvars is off, so prompt expansion later executes it (regression in 21.14.9) (virtualenv 21.14.13 fixes all 2 advisories found for 21.14.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.13 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "7.8"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cx6f-vjhg-g3cc"
+            },
+            {
+              "id": "GHSA-22wc-j8c9-7gxg",
+              "name": "Ghsa22wcJ8c97gxg",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.4"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg"
+            },
+            {
+              "id": "GHSA-c7vg-7rqj-fjhq",
+              "name": "GhsaC7vg7rqjFjhq",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Untrusted lock waits can stall release of private async locks"
+              },
+              "fullDescription": {
+                "text": "filelock: Untrusted lock waits can stall release of private async locks (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.7"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq"
+            },
+            {
+              "id": "GHSA-cx2x-xp53-fq3w",
+              "name": "GhsaCx2xXp53Fq3w",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Failed async lock construction disables fork resets for other locks"
+              },
+              "fullDescription": {
+                "text": "filelock: Failed async lock construction disables fork resets for other locks (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.7"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w"
+            },
+            {
+              "id": "GHSA-fmp2-7mgr-gp5h",
+              "name": "GhsaFmp27mgrGp5h",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Planted Windows path prevents private soft-lock recovery"
+              },
+              "fullDescription": {
+                "text": "filelock: Planted Windows path prevents private soft-lock recovery (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.7"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h"
+            },
+            {
+              "id": "GHSA-jcf5-mpj4-xfg8",
+              "name": "GhsaJcf5Mpj4Xfg8",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: ReadWriteLock can remove unrelated empty directories"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock can remove unrelated empty directories (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "4.4"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-jcf5-mpj4-xfg8"
+            },
+            {
+              "id": "GHSA-4j63-6c4x-wfg4",
+              "name": "Ghsa4j636c4xWfg4",
+              "shortDescription": {
+                "text": "soupsieve 2.9: Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time"
+              },
+              "fullDescription": {
+                "text": "Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 2.10.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-4j63-6c4x-wfg4"
+            },
+            {
+              "id": "GHSA-7g44-g9rc-x53w",
+              "name": "Ghsa7g44G9rcX53w",
+              "shortDescription": {
+                "text": "soupsieve 2.9: Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack"
+              },
+              "fullDescription": {
+                "text": "Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 3.0.2 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "5.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-7g44-g9rc-x53w"
+            },
+            {
+              "id": "GHSA-4f8h-vr72-p32c",
+              "name": "Ghsa4f8hVr72P32c",
+              "shortDescription": {
+                "text": "virtualenv 21.14.9: virtualenv: Temporary app-data can leave dangling seed package links"
+              },
+              "fullDescription": {
+                "text": "virtualenv: Temporary app-data can leave dangling seed package links (virtualenv 21.14.13 fixes all 2 advisories found for 21.14.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "help": {
+                "text": "Upgrade to 21.14.10 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "6.0"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-4f8h-vr72-p32c"
+            },
+            {
+              "id": "GHSA-386w-3w6q-9c53",
+              "name": "Ghsa386w3w6q9c53",
+              "shortDescription": {
+                "text": "filelock 4.2.9: FileLock on Unix lets two processes hold one lock after another user removes the lock file"
+              },
+              "fullDescription": {
+                "text": "FileLock on Unix lets two processes hold one lock after another user removes the lock file (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.2.12 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53"
+            },
+            {
+              "id": "GHSA-57mc-wxv7-332q",
+              "name": "Ghsa57mcWxv7332q",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Read-handle oplock stalls unrelated async tasks on Windows"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-handle oplock stalls unrelated async tasks on Windows (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q"
+            },
+            {
+              "id": "GHSA-5qxg-3g64-7g62",
+              "name": "Ghsa5qxg3g647g62",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Shared-directory entries delay read-write locks beyond timeout"
+              },
+              "fullDescription": {
+                "text": "filelock: Shared-directory entries delay read-write locks beyond timeout (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62"
+            },
+            {
+              "id": "GHSA-69rv-9gxw-r2jh",
+              "name": "Ghsa69rv9gxwR2jh",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-69rv-9gxw-r2jh"
+            },
+            {
+              "id": "GHSA-6hxh-7x44-pwfg",
+              "name": "Ghsa6hxh7x44Pwfg",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout"
+              },
+              "fullDescription": {
+                "text": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg"
+            },
+            {
+              "id": "GHSA-6w8w-m5rc-xhvp",
+              "name": "Ghsa6w8wM5rcXhvp",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal"
+              },
+              "fullDescription": {
+                "text": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp"
+            },
+            {
+              "id": "GHSA-7mx6-8qvh-pvc4",
+              "name": "Ghsa7mx68qvhPvc4",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Linux overflow UID can admit attacker-owned lock trees"
+              },
+              "fullDescription": {
+                "text": "filelock: Linux overflow UID can admit attacker-owned lock trees (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4"
+            },
+            {
+              "id": "GHSA-8f2v-28m2-26xx",
+              "name": "Ghsa8f2v28m226xx",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Temporary-directory exhaustion can expose files through strict lock publication"
+              },
+              "fullDescription": {
+                "text": "filelock: Temporary-directory exhaustion can expose files through strict lock publication (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx"
+            },
+            {
+              "id": "GHSA-8gxc-gmm5-cjc4",
+              "name": "Ghsa8gxcGmm5Cjc4",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Failed async release can unlock under a later holder"
+              },
+              "fullDescription": {
+                "text": "filelock: Failed async release can unlock under a later holder (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4"
+            },
+            {
+              "id": "GHSA-f37p-fqrx-f498",
+              "name": "GhsaF37pFqrxF498",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Read-only oplock can hold strict lock acquisition past its timeout"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-only oplock can hold strict lock acquisition past its timeout (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498"
+            },
+            {
+              "id": "GHSA-f65c-c2qh-wf3m",
+              "name": "GhsaF65cC2qhWf3m",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Planted claims delay bounded StrictSoftFileLock acquires"
+              },
+              "fullDescription": {
+                "text": "filelock: Planted claims delay bounded StrictSoftFileLock acquires (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m"
+            },
+            {
+              "id": "GHSA-fff3-xpx8-wvvv",
+              "name": "GhsaFff3Xpx8Wvvv",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.2"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv"
+            },
+            {
+              "id": "GHSA-gqj6-5294-r46r",
+              "name": "GhsaGqj65294R46r",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Strict soft lock can chmod unrelated directory"
+              },
+              "fullDescription": {
+                "text": "filelock: Strict soft lock can chmod unrelated directory (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r"
+            },
+            {
+              "id": "GHSA-gvhc-qmqx-22pq",
+              "name": "GhsaGvhcQmqx22pq",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: SoftFileLock recovery can admit two holders through a live break name"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftFileLock recovery can admit two holders through a live break name (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gvhc-qmqx-22pq"
+            },
+            {
+              "id": "GHSA-h4mc-mqxc-5vrm",
+              "name": "GhsaH4mcMqxc5vrm",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Soft locks admit overlapping holders with a foreign procfs mount"
+              },
+              "fullDescription": {
+                "text": "filelock: Soft locks admit overlapping holders with a foreign procfs mount (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm"
+            },
+            {
+              "id": "GHSA-hjx8-83j4-9x3q",
+              "name": "GhsaHjx883j49x3q",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q"
+            },
+            {
+              "id": "GHSA-j77v-qg7h-37qr",
+              "name": "GhsaJ77vQg7h37qr",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: SoftReadWriteLock timeout overrun on growing generation log"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock timeout overrun on growing generation log (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr"
+            },
+            {
+              "id": "GHSA-jcqr-c9r9-vgjh",
+              "name": "GhsaJcqrC9r9Vgjh",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Read-only local account can stall strict lock acquisition on Windows"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-only local account can stall strict lock acquisition on Windows (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh"
+            },
+            {
+              "id": "GHSA-jw9g-h6rh-jp8v",
+              "name": "GhsaJw9gH6rhJp8v",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v"
+            },
+            {
+              "id": "GHSA-q5j8-xrw5-8mhf",
+              "name": "GhsaQ5j8Xrw58mhf",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Writable strict sentinel can admit a soft lock beside its holder"
+              },
+              "fullDescription": {
+                "text": "filelock: Writable strict sentinel can admit a soft lock beside its holder (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf"
+            },
+            {
+              "id": "GHSA-qg3h-xpfc-449f",
+              "name": "GhsaQg3hXpfc449f",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Crafted lock database delays free ReadWriteLock acquisition"
+              },
+              "fullDescription": {
+                "text": "filelock: Crafted lock database delays free ReadWriteLock acquisition (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f"
+            },
+            {
+              "id": "GHSA-qhq2-c99f-cqjv",
+              "name": "GhsaQhq2C99fCqjv",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: Read-only handles can strand strict lock claims on Windows"
+              },
+              "fullDescription": {
+                "text": "filelock: Read-only handles can strand strict lock claims on Windows (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.3"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv"
+            },
+            {
+              "id": "GHSA-v72p-9mx4-gh3c",
+              "name": "GhsaV72p9mx4Gh3c",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: ReadWriteLock write holds overlap on read-only SQLite header"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock write holds overlap on read-only SQLite header (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c"
+            },
+            {
+              "id": "GHSA-vggp-mrgc-7g8j",
+              "name": "GhsaVggpMrgc7g8j",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: ReadWriteLock write holds overlap after WAL header race"
+              },
+              "fullDescription": {
+                "text": "filelock: ReadWriteLock write holds overlap after WAL header race (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "3.6"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j"
+            },
+            {
+              "id": "GHSA-x3f4-g3q6-f985",
+              "name": "GhsaX3f4G3q6F985",
+              "shortDescription": {
+                "text": "filelock 4.2.9: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse"
+              },
+              "fullDescription": {
+                "text": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.)"
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "Upgrade to 4.3.0 or later."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "vulnerability",
+                  "dependency"
+                ],
+                "precision": "high",
+                "security-severity": "2.5"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985"
+            },
+            {
+              "id": "no-source-url",
+              "name": "NoSourceLink",
+              "shortDescription": {
+                "text": "No source link"
+              },
+              "fullDescription": {
+                "text": "The package lists no homepage or source code link."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "The package lists no homepage or source code link."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "pypi"
+                ],
+                "precision": "medium",
+                "security-severity": "2.0"
+              },
+              "helpUri": "https://pypi.org/project/httpx2-jsfetch/"
+            },
+            {
+              "id": "not-checked",
+              "name": "NotChecked",
+              "shortDescription": {
+                "text": "Not checked"
+              },
+              "fullDescription": {
+                "text": "URL, path or editable requirement that lockguard cannot check."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              },
+              "help": {
+                "text": "URL, path or editable requirement that lockguard cannot check."
+              },
+              "properties": {
+                "tags": [
+                  "security",
+                  "supply-chain",
+                  "input"
+                ],
+                "precision": "medium"
+              }
+            }
+          ]
+        }
+      },
+      "automationDetails": {
+        "id": "lockguard/"
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "toolExecutionNotifications": []
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "GHSA-6655-6qjp-jx7x",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "soupsieve 2.9: Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.) IDs: GHSA-6655-6qjp-jx7x, CVE-2026-126191 Fix: Upgrade to 3.0.2 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3224
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7023df4f5d8cdfd5b5f7ac8f6c0f17d89f11123037f65028ca7b44c9a49978d7"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "soupsieve",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-mmhr-3c5m-f64f",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "soupsieve 2.9: Soup Sieve: Polynomial-time denial of service in the descendant combinator Soup Sieve: Polynomial-time denial of service in the descendant combinator (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.) IDs: GHSA-mmhr-3c5m-f64f, CVE-2026-126190 Fix: Upgrade to 4.0.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3224
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "2811b7a807f22f1560825c2919b5c49bed758a2e3e5cd5e85e422eeca1e569c3"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "soupsieve",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-cx6f-vjhg-g3cc",
+          "ruleIndex": 2,
+          "level": "error",
+          "message": {
+            "text": "virtualenv 21.14.9: virtualenv: Bash activator leaves the --prompt value unescaped in PS1 when promptvars is off, so prompt expansion later executes it (regression in 21.14.9) virtualenv: Bash activator leaves the --prompt value unescaped in PS1 when promptvars is off, so prompt expansion later executes it (regression in 21.14.9) (virtualenv 21.14.13 fixes all 2 advisories found for 21.14.9.) IDs: GHSA-cx6f-vjhg-g3cc, CVE-2026-115586, BIT-virtualenv-2026-115586, PYSEC-2026-4402 Fix: Upgrade to 21.14.13 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3471
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7572490d9a2b303b08d74cf111916040ace06c59f90b7f291661ec7186202f6b"
+          },
+          "properties": {
+            "severity": "high",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-22wc-j8c9-7gxg",
+          "ruleIndex": 3,
+          "level": "warning",
+          "message": {
+            "text": "filelock 4.2.9: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap filelock: ReadWriteLock can overwrite victim-owned files through a directory swap (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-22wc-j8c9-7gxg, CVE-2026-144395 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "e6c72280f34ab38f0fd5c2e960bf5234493d1c2d5432ef279511b6bacd9f131b"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-c7vg-7rqj-fjhq",
+          "ruleIndex": 4,
+          "level": "warning",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Untrusted lock waits can stall release of private async locks filelock: Untrusted lock waits can stall release of private async locks (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-c7vg-7rqj-fjhq, CVE-2026-144340 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "bfe3d4d1faa0b0fb65f5ae4e39af592ee9486c158f93b8449886c7de627eff71"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-cx2x-xp53-fq3w",
+          "ruleIndex": 5,
+          "level": "warning",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Failed async lock construction disables fork resets for other locks filelock: Failed async lock construction disables fork resets for other locks (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-cx2x-xp53-fq3w, CVE-2026-144335 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "4c83f887ff0de326d2933b1c7a6ad4cd63b19253f3b7593c7961add4c6926285"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-fmp2-7mgr-gp5h",
+          "ruleIndex": 6,
+          "level": "warning",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Planted Windows path prevents private soft-lock recovery filelock: Planted Windows path prevents private soft-lock recovery (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-fmp2-7mgr-gp5h, CVE-2026-144334 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "eff1765eda3afb5d529b7b384aee51e9bc23681914f3e6cf833a0aec5ff5b828"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-jcf5-mpj4-xfg8",
+          "ruleIndex": 7,
+          "level": "warning",
+          "message": {
+            "text": "filelock 4.2.9: filelock: ReadWriteLock can remove unrelated empty directories filelock: ReadWriteLock can remove unrelated empty directories (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-jcf5-mpj4-xfg8, CVE-2026-144349 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "6220f4acb35e00d0237d20674a43f20849b00267bb5ec6af0911cab64f66760c"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-4j63-6c4x-wfg4",
+          "ruleIndex": 8,
+          "level": "warning",
+          "message": {
+            "text": "soupsieve 2.9: Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.) IDs: GHSA-4j63-6c4x-wfg4, CVE-2026-126192 Fix: Upgrade to 2.10.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3224
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "756c055cf756d77a4f2981fa3b45c81bcc92fc6c5de1316763ac5826d78e2eec"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "soupsieve",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-7g44-g9rc-x53w",
+          "ruleIndex": 9,
+          "level": "warning",
+          "message": {
+            "text": "soupsieve 2.9: Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack (soupsieve 4.0.0 fixes all 4 advisories found for 2.9.) IDs: GHSA-7g44-g9rc-x53w, CVE-2026-126193 Fix: Upgrade to 3.0.2 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3224
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "5ee602fcbdf264a4778467ccab5233b817e4f363fee0c6f71ea7f088c0efdeaf"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "soupsieve",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-4f8h-vr72-p32c",
+          "ruleIndex": 10,
+          "level": "warning",
+          "message": {
+            "text": "virtualenv 21.14.9: virtualenv: Temporary app-data can leave dangling seed package links virtualenv: Temporary app-data can leave dangling seed package links (virtualenv 21.14.13 fixes all 2 advisories found for 21.14.9.) IDs: GHSA-4f8h-vr72-p32c, CVE-2026-113713, BIT-virtualenv-2026-113713, PYSEC-2026-4372 Fix: Upgrade to 21.14.10 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3471
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "416c03cd57d43da28a6e8ded74fbaef51f53de7178426715021864550dae6d7e"
+          },
+          "properties": {
+            "severity": "medium",
+            "package": "virtualenv",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-386w-3w6q-9c53",
+          "ruleIndex": 11,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: FileLock on Unix lets two processes hold one lock after another user removes the lock file FileLock on Unix lets two processes hold one lock after another user removes the lock file (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-386w-3w6q-9c53, CVE-2026-144405 Fix: Upgrade to 4.2.12 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "1a9859dcc4728230049272015f91c38623c459d28b957164136bcf45482d9fa5"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-57mc-wxv7-332q",
+          "ruleIndex": 12,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Read-handle oplock stalls unrelated async tasks on Windows filelock: Read-handle oplock stalls unrelated async tasks on Windows (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-57mc-wxv7-332q, CVE-2026-144339 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "03f376c845adf7672a22859fd6fee84be7854fa196497edd5961d76df12ad4cf"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-5qxg-3g64-7g62",
+          "ruleIndex": 13,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Shared-directory entries delay read-write locks beyond timeout filelock: Shared-directory entries delay read-write locks beyond timeout (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-5qxg-3g64-7g62, CVE-2026-144338 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "5e0c4ba5585cb50989b9aea90ca88e01ec2211220f032b0a75c8178bd71b8538"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-69rv-9gxw-r2jh",
+          "ruleIndex": 14,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record filelock: SoftFileLock recovery can admit two holders through a foreign-owned record (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-69rv-9gxw-r2jh, CVE-2026-144351 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c6df34abde7f0e1e88bf13b32838c8e135f333befbad1379a0cfb4fb75d59559"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-6hxh-7x44-pwfg",
+          "ruleIndex": 15,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-6hxh-7x44-pwfg, CVE-2026-144389 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "b1bebc2b2d6b53f7a6991272fab1198afee7268d3758be249b2579302aa88bfc"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-6w8w-m5rc-xhvp",
+          "ruleIndex": 16,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal filelock: Mixed strict and soft locks can overlap after foreign sentinel removal (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-6w8w-m5rc-xhvp, CVE-2026-144403 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "5eed3f2694d71c6a86e49ecbe1d121ce3a2a8510b2f9f15814329bf745097d62"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-7mx6-8qvh-pvc4",
+          "ruleIndex": 17,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Linux overflow UID can admit attacker-owned lock trees filelock: Linux overflow UID can admit attacker-owned lock trees (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-7mx6-8qvh-pvc4, CVE-2026-144382 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "fd5cf0e67c0a46779f29dbd2d083a42adc6e6881b22c7515a5a3464f74763c9f"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-8f2v-28m2-26xx",
+          "ruleIndex": 18,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Temporary-directory exhaustion can expose files through strict lock publication filelock: Temporary-directory exhaustion can expose files through strict lock publication (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-8f2v-28m2-26xx, CVE-2026-144388 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "09029392af645e81efc31acf320d272457e1414f72cc37e3399f3104b3109eaa"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-8gxc-gmm5-cjc4",
+          "ruleIndex": 19,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Failed async release can unlock under a later holder filelock: Failed async release can unlock under a later holder (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-8gxc-gmm5-cjc4, CVE-2026-144383 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c414c63df1f3e5d7bdc355d130abf08b527ad0285c17158e18aac495cafd4de0"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-f37p-fqrx-f498",
+          "ruleIndex": 20,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Read-only oplock can hold strict lock acquisition past its timeout filelock: Read-only oplock can hold strict lock acquisition past its timeout (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-f37p-fqrx-f498, CVE-2026-144392 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c5d4f609a40fdee30f353903fc7c3c7914982b7b6d931c96f42fec3085a93bb6"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-f65c-c2qh-wf3m",
+          "ruleIndex": 21,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Planted claims delay bounded StrictSoftFileLock acquires filelock: Planted claims delay bounded StrictSoftFileLock acquires (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-f65c-c2qh-wf3m, CVE-2026-144333 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "48df01eea59333638306b665bf5550ade3584a6ecf3b27ef7afb6d4aa65496d9"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-fff3-xpx8-wvvv",
+          "ruleIndex": 22,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-fff3-xpx8-wvvv, CVE-2026-144394 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7840f261628f5ea6b33d2c9947e8d6578efdc1aeca250c3196e3326341788ce6"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-gqj6-5294-r46r",
+          "ruleIndex": 23,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Strict soft lock can chmod unrelated directory filelock: Strict soft lock can chmod unrelated directory (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-gqj6-5294-r46r, CVE-2026-144381 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "a2ce9f3f36a1bd01700554577050ab9673ac2e6bf42e07adbaa0219da6f10b40"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-gvhc-qmqx-22pq",
+          "ruleIndex": 24,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: SoftFileLock recovery can admit two holders through a live break name filelock: SoftFileLock recovery can admit two holders through a live break name (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-gvhc-qmqx-22pq, CVE-2026-144350 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "4b07fe2509e4131ff70f16a4722f45662fb824818a6f8de5b5e10cb1b2623ea0"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-h4mc-mqxc-5vrm",
+          "ruleIndex": 25,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Soft locks admit overlapping holders with a foreign procfs mount filelock: Soft locks admit overlapping holders with a foreign procfs mount (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-h4mc-mqxc-5vrm, CVE-2026-144384 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "5b32a56b82f5b7302916da531457da50adf646017602cc88f3cac6108c59b5e4"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-hjx8-83j4-9x3q",
+          "ruleIndex": 26,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal filelock: ReadWriteLock can delete a private file from a leftover SQLite journal (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-hjx8-83j4-9x3q, CVE-2026-144353 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "c536ac4b66bd51b2715eaf46142334ebeaad487caf491e0d8f6053e779175dc2"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-j77v-qg7h-37qr",
+          "ruleIndex": 27,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: SoftReadWriteLock timeout overrun on growing generation log filelock: SoftReadWriteLock timeout overrun on growing generation log (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-j77v-qg7h-37qr, CVE-2026-144387 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "1d25c6a13916874e8a5226742c4b5f8eb0cf8cb3d242b26c0e788179a41da8ef"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-jcqr-c9r9-vgjh",
+          "ruleIndex": 28,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Read-only local account can stall strict lock acquisition on Windows filelock: Read-only local account can stall strict lock acquisition on Windows (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-jcqr-c9r9-vgjh, CVE-2026-144342 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "833956d153c1d3d55573e099ba078da9dad233d14d8e596ca2d8f5176692153e"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-jw9g-h6rh-jp8v",
+          "ruleIndex": 29,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-jw9g-h6rh-jp8v, CVE-2026-144393 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "7e49d435192a9dd7a4c38567c370c4084daf750ecbc875fc9c33d074cdd8b5ed"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-q5j8-xrw5-8mhf",
+          "ruleIndex": 30,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Writable strict sentinel can admit a soft lock beside its holder filelock: Writable strict sentinel can admit a soft lock beside its holder (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-q5j8-xrw5-8mhf, CVE-2026-144391 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "83d0ea2e1e75580c566df12cb9fa5c82128d37e16144653f3ba71a10d397ae54"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-qg3h-xpfc-449f",
+          "ruleIndex": 31,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Crafted lock database delays free ReadWriteLock acquisition filelock: Crafted lock database delays free ReadWriteLock acquisition (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-qg3h-xpfc-449f, CVE-2026-144336 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "4851c47bdc6210227120f7cfa6697751aad780fbb6fd47a0c7296faf04ad8a88"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-qhq2-c99f-cqjv",
+          "ruleIndex": 32,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: Read-only handles can strand strict lock claims on Windows filelock: Read-only handles can strand strict lock claims on Windows (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-qhq2-c99f-cqjv, CVE-2026-144404 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "a7908e59c835ae7b25b3b27b30ef32831aea54df63ae689eb31843ef0bef1c49"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-v72p-9mx4-gh3c",
+          "ruleIndex": 33,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: ReadWriteLock write holds overlap on read-only SQLite header filelock: ReadWriteLock write holds overlap on read-only SQLite header (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-v72p-9mx4-gh3c, CVE-2026-144352 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "166cc5ee893c2bbc034e0399eda13eaeba11174d4d03c7951162e9706cce75cf"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-vggp-mrgc-7g8j",
+          "ruleIndex": 34,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: ReadWriteLock write holds overlap after WAL header race filelock: ReadWriteLock write holds overlap after WAL header race (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-vggp-mrgc-7g8j, CVE-2026-144385 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "6f42ba993cab066dede7f3c9b7ed2a23eb27ffb12eb6b5fd174663a97f058b57"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "GHSA-x3f4-g3q6-f985",
+          "ruleIndex": 35,
+          "level": "note",
+          "message": {
+            "text": "filelock 4.2.9: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse (filelock 4.3.0 fixes all 30 advisories found for 4.2.9.) IDs: GHSA-x3f4-g3q6-f985, CVE-2026-144386 Fix: Upgrade to 4.3.0 or later."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 957
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "9c689e002310b1b486d8047b7923f5a87ae411ab455d5f173e98f366bb44d4fb"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "filelock",
+            "check": "vulnerability"
+          }
+        },
+        {
+          "ruleId": "no-source-url",
+          "ruleIndex": 36,
+          "level": "note",
+          "message": {
+            "text": "httpx2-jsfetch lists no homepage or source code link Without a source link it is hard to check who maintains it or what the code does."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/poetry-poetry.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1049
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "8fccb72fa6f6d9f7b1e25a2ef9dba28a16526c68cb954605966ecd2842c8bd3e"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "httpx2-jsfetch",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "no-source-url",
+          "ruleIndex": 36,
+          "level": "note",
+          "message": {
+            "text": "verspec lists no homepage or source code link Without a source link it is hard to check who maintains it or what the code does."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 3462
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "01f817b5a4e284bfa2517b4ee77c406242491e1087f86a2f4bbc035963291339"
+          },
+          "properties": {
+            "severity": "low",
+            "package": "verspec",
+            "check": "pypi"
+          }
+        },
+        {
+          "ruleId": "not-checked",
+          "ruleIndex": 37,
+          "level": "note",
+          "message": {
+            "text": "URL / path requirement not checked lockguard only checks packages that come from PyPI. Source: https://github.com/pydantic/pydantic-docs#51a5fa18eb3fefc71fe566c58fc0682183a9bbb1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "inputs/pydantic-uv.lock",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 2387
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "lockguard/v1": "da5d8ec69fadba29f1a725ee55003025ea691de0c0812ac312283dcab07127dc"
+          },
+          "properties": {
+            "severity": "info",
+            "package": "pydantic-docs",
+            "check": "input"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Synthetic demo input (written for this example, not taken from a project).
+# It mixes real popular packages with misspellings, to show the typosquat and
+# PyPI-metadata checks. lockguard only reads PyPI metadata; nothing is installed.
+requests==2.32.3
+reqeusts
+python-dateutils
+colourama
+djang0
+urlib3
+setup-tools
+-e git+https://github.com/pallets/click.git#egg=click

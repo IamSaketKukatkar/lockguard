@@ -1,0 +1,8 @@
+lockguard 0.1.0: 4 input(s), 30 dependencies, 30 findings (1.433 s)
+  inputs/owner-repos/perfgate/pyproject.toml [pyproject] 3 dependencies
+  inputs/owner-repos/receipts/pyproject.toml [pyproject] 7 dependencies
+  inputs/owner-repos/retrace/pyproject.toml [pyproject] 12 dependencies
+  inputs/owner-repos/veil/pyproject.toml [pyproject] 8 dependencies
+
+Summary: critical 0, high 0, medium 0, low 0, info 30
+(30 finding(s) below 'low' not shown; use --min-severity info)
