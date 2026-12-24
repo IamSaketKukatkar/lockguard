@@ -33,6 +33,9 @@ class InputError(Exception):
 
 def read_text(path: str, max_bytes: int = MAX_FILE_BYTES) -> str:
     """Read a text file with a size cap. Handles a UTF-8 BOM and reports clear errors."""
+    # Windows raises PermissionError (not IsADirectoryError) when a folder is opened.
+    if os.path.isdir(path):
+        raise InputError(f"expected a file but got a folder: {path}")
     try:
         with open(path, "rb") as fh:
             data = fh.read(max_bytes + 1)
